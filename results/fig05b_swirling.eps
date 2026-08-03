@@ -1,0 +1,4457 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: (MATLAB, The Mathworks, Inc. Version 9.12.0.1884302 \(R2022a\). Operating System: Mac OS X)
+%%Title: /Users/abraham/Downloads/Flocking-main/code/swirling.eps
+%%CreationDate: 2023-08-23T19:13:51
+%%Pages: (atend)
+%%BoundingBox:     0     0   560   420
+%%LanguageLevel: 3
+%%EndComments
+%%BeginProlog
+%%BeginResource: procset (Apache XML Graphics Std ProcSet) 1.2 0
+%%Version: 1.2 0
+%%Copyright: (Copyright 2001-2003,2010 The Apache Software Foundation. License terms: http://www.apache.org/licenses/LICENSE-2.0)
+/bd{bind def}bind def
+/ld{load def}bd
+/GR/grestore ld
+/GS/gsave ld
+/RM/rmoveto ld
+/C/curveto ld
+/t/show ld
+/L/lineto ld
+/ML/setmiterlimit ld
+/CT/concat ld
+/f/fill ld
+/N/newpath ld
+/S/stroke ld
+/CC/setcmykcolor ld
+/A/ashow ld
+/cp/closepath ld
+/RC/setrgbcolor ld
+/LJ/setlinejoin ld
+/GC/setgray ld
+/LW/setlinewidth ld
+/M/moveto ld
+/re {4 2 roll M
+1 index 0 rlineto
+0 exch rlineto
+neg 0 rlineto
+cp } bd
+/_ctm matrix def
+/_tm matrix def
+/BT { _ctm currentmatrix pop matrix _tm copy pop 0 0 moveto } bd
+/ET { _ctm setmatrix } bd
+/iTm { _ctm setmatrix _tm concat } bd
+/Tm { _tm astore pop iTm 0 0 moveto } bd
+/ux 0.0 def
+/uy 0.0 def
+/F {
+  /Tp exch def
+  /Tf exch def
+  Tf findfont Tp scalefont setfont
+  /cf Tf def  /cs Tp def
+} bd
+/ULS {currentpoint /uy exch def /ux exch def} bd
+/ULE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add moveto  Tcx uy To add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/OLE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add cs add moveto Tcx uy To add cs add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/SOE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add cs 10 mul 26 idiv add moveto Tcx uy To add cs 10 mul 26 idiv add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/QT {
+/Y22 exch store
+/X22 exch store
+/Y21 exch store
+/X21 exch store
+currentpoint
+/Y21 load 2 mul add 3 div exch
+/X21 load 2 mul add 3 div exch
+/X21 load 2 mul /X22 load add 3 div
+/Y21 load 2 mul /Y22 load add 3 div
+/X22 load /Y22 load curveto
+} bd
+/SSPD {
+dup length /d exch dict def
+{
+/v exch def
+/k exch def
+currentpagedevice k known {
+/cpdv currentpagedevice k get def
+v cpdv ne {
+/upd false def
+/nullv v type /nulltype eq def
+/nullcpdv cpdv type /nulltype eq def
+nullv nullcpdv or
+{
+/upd true def
+} {
+/sametype v type cpdv type eq def
+sametype {
+v type /arraytype eq {
+/vlen v length def
+/cpdvlen cpdv length def
+vlen cpdvlen eq {
+0 1 vlen 1 sub {
+/i exch def
+/obj v i get def
+/cpdobj cpdv i get def
+obj cpdobj ne {
+/upd true def
+exit
+} if
+} for
+} {
+/upd true def
+} ifelse
+} {
+v type /dicttype eq {
+v {
+/dv exch def
+/dk exch def
+/cpddv cpdv dk get def
+dv cpddv ne {
+/upd true def
+exit
+} if
+} forall
+} {
+/upd true def
+} ifelse
+} ifelse
+} if
+} ifelse
+upd true eq {
+d k v put
+} if
+} if
+} if
+} forall
+d length 0 gt {
+d setpagedevice
+} if
+} bd
+/RE { % /NewFontName [NewEncodingArray] /FontName RE -
+  findfont dup length dict begin
+  {
+    1 index /FID ne
+    {def} {pop pop} ifelse
+  } forall
+  /Encoding exch def
+  /FontName 1 index def
+  currentdict definefont pop
+  end
+} bind def
+%%EndResource
+%%BeginResource: procset (Apache XML Graphics EPS ProcSet) 1.0 0
+%%Version: 1.0 0
+%%Copyright: (Copyright 2002-2003 The Apache Software Foundation. License terms: http://www.apache.org/licenses/LICENSE-2.0)
+/BeginEPSF { %def
+/b4_Inc_state save def         % Save state for cleanup
+/dict_count countdictstack def % Count objects on dict stack
+/op_count count 1 sub def      % Count objects on operand stack
+userdict begin                 % Push userdict on dict stack
+/showpage { } def              % Redefine showpage, { } = null proc
+0 setgray 0 setlinecap         % Prepare graphics state
+1 setlinewidth 0 setlinejoin
+10 setmiterlimit [ ] 0 setdash newpath
+/languagelevel where           % If level not equal to 1 then
+{pop languagelevel             % set strokeadjust and
+1 ne                           % overprint to their defaults.
+{false setstrokeadjust false setoverprint
+} if
+} if
+} bd
+/EndEPSF { %def
+count op_count sub {pop} repeat            % Clean up stacks
+countdictstack dict_count sub {end} repeat
+b4_Inc_state restore
+} bd
+%%EndResource
+%FOPBeginFontDict
+%%IncludeResource: font Courier-Oblique
+%%IncludeResource: font Courier-BoldOblique
+%%IncludeResource: font Courier-Bold
+%%IncludeResource: font ZapfDingbats
+%%IncludeResource: font Symbol
+%%IncludeResource: font Helvetica
+%%IncludeResource: font Helvetica-Oblique
+%%IncludeResource: font Helvetica-Bold
+%%IncludeResource: font Helvetica-BoldOblique
+%%IncludeResource: font Times-Roman
+%%IncludeResource: font Times-Italic
+%%IncludeResource: font Times-Bold
+%%IncludeResource: font Times-BoldItalic
+%%IncludeResource: font Courier
+%FOPEndFontDict
+%%BeginResource: encoding WinAnsiEncoding
+/WinAnsiEncoding [
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /space /exclam /quotedbl
+/numbersign /dollar /percent /ampersand /quotesingle
+/parenleft /parenright /asterisk /plus /comma
+/hyphen /period /slash /zero /one
+/two /three /four /five /six
+/seven /eight /nine /colon /semicolon
+/less /equal /greater /question /at
+/A /B /C /D /E
+/F /G /H /I /J
+/K /L /M /N /O
+/P /Q /R /S /T
+/U /V /W /X /Y
+/Z /bracketleft /backslash /bracketright /asciicircum
+/underscore /quoteleft /a /b /c
+/d /e /f /g /h
+/i /j /k /l /m
+/n /o /p /q /r
+/s /t /u /v /w
+/x /y /z /braceleft /bar
+/braceright /asciitilde /bullet /Euro /bullet
+/quotesinglbase /florin /quotedblbase /ellipsis /dagger
+/daggerdbl /circumflex /perthousand /Scaron /guilsinglleft
+/OE /bullet /Zcaron /bullet /bullet
+/quoteleft /quoteright /quotedblleft /quotedblright /bullet
+/endash /emdash /asciitilde /trademark /scaron
+/guilsinglright /oe /bullet /zcaron /Ydieresis
+/space /exclamdown /cent /sterling /currency
+/yen /brokenbar /section /dieresis /copyright
+/ordfeminine /guillemotleft /logicalnot /sfthyphen /registered
+/macron /degree /plusminus /twosuperior /threesuperior
+/acute /mu /paragraph /middot /cedilla
+/onesuperior /ordmasculine /guillemotright /onequarter /onehalf
+/threequarters /questiondown /Agrave /Aacute /Acircumflex
+/Atilde /Adieresis /Aring /AE /Ccedilla
+/Egrave /Eacute /Ecircumflex /Edieresis /Igrave
+/Iacute /Icircumflex /Idieresis /Eth /Ntilde
+/Ograve /Oacute /Ocircumflex /Otilde /Odieresis
+/multiply /Oslash /Ugrave /Uacute /Ucircumflex
+/Udieresis /Yacute /Thorn /germandbls /agrave
+/aacute /acircumflex /atilde /adieresis /aring
+/ae /ccedilla /egrave /eacute /ecircumflex
+/edieresis /igrave /iacute /icircumflex /idieresis
+/eth /ntilde /ograve /oacute /ocircumflex
+/otilde /odieresis /divide /oslash /ugrave
+/uacute /ucircumflex /udieresis /yacute /thorn
+/ydieresis
+] def
+%%EndResource
+%FOPBeginFontReencode
+/Courier-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-Oblique exch definefont pop
+/Courier-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-BoldOblique exch definefont pop
+/Courier-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-Bold exch definefont pop
+/Helvetica findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica exch definefont pop
+/Helvetica-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-Oblique exch definefont pop
+/Helvetica-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-Bold exch definefont pop
+/Helvetica-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-BoldOblique exch definefont pop
+/Times-Roman findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Roman exch definefont pop
+/Times-Italic findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Italic exch definefont pop
+/Times-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Bold exch definefont pop
+/Times-BoldItalic findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-BoldItalic exch definefont pop
+/Courier findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier exch definefont pop
+%FOPEndFontReencode
+%%EndProlog
+%%Page: 1 1
+%%PageBoundingBox: 0 0 560 420
+%%BeginPageSetup
+[1 0 0 -1 0 420] CT
+%%EndPageSetup
+GS
+1 GC
+N
+0 0 560 420 re
+f
+GR
+GS
+1 GC
+N
+0 0 560 420 re
+f
+GR
+GS
+1 GC
+N
+111 308.5 M
+507 308.5 L
+507 31.5 L
+111 31.5 L
+cp
+f
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 308.5 M
+507 308.5 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 308.5 M
+111 304.545 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+302.396 308.5 M
+302.396 304.545 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+493.791 308.5 M
+493.791 304.545 L
+S
+GR
+GS
+[1 0 0 1 111 318.5] CT
+0.149 GC
+/Helvetica 40 F
+GS
+[1 0 0 1 0 0] CT
+-11.5 39 moveto 
+1 -1 scale
+(0) t 
+GR
+GR
+GS
+[1 0 0 1 290 358] CT
+0.149 GC
+N
+4.047 -0.688 M
+4.047 -0.906 4.203 -1.328 QT
+5.313 -3.656 6.281 -5.891 QT
+7.25 -8.125 8.023 -10.242 QT
+8.797 -12.359 9.438 -14.766 QT
+6.875 -14.766 L
+5.406 -14.766 4.141 -13.852 QT
+2.875 -12.938 2.031 -11.531 QT
+1.953 -11.375 1.797 -11.375 QT
+1.328 -11.375 L
+0.953 -11.375 0.953 -11.766 QT
+0.953 -11.844 1.031 -12 QT
+2.344 -14.219 3.836 -15.734 QT
+5.328 -17.25 7.203 -17.25 QT
+21.719 -17.25 L
+22.125 -17.25 22.422 -16.977 QT
+22.719 -16.703 22.719 -16.234 QT
+22.719 -15.641 22.297 -15.203 QT
+21.875 -14.766 21.297 -14.766 QT
+16.188 -14.766 L
+15.547 -11.625 15.484 -8.641 QT
+15.484 -4.781 16.844 -1.688 QT
+16.953 -1.453 16.953 -1.188 QT
+16.953 -0.766 16.703 -0.391 QT
+16.453 -0.016 16.047 0.219 QT
+15.641 0.453 15.203 0.453 QT
+14.141 0.453 13.75 -1.266 QT
+13.359 -2.984 13.359 -4.609 QT
+13.359 -6.891 13.75 -9.016 QT
+14.141 -11.141 15 -14.766 QT
+10.641 -14.766 L
+7.484 -1.953 6.844 -0.641 QT
+6.266 0.453 5.281 0.453 QT
+4.781 0.453 4.414 0.125 QT
+4.047 -0.203 4.047 -0.688 QT
+cp
+f
+GR
+GS
+[1 0 0 1 471 358] CT
+0.149 GC
+/Helvetica 40 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(2) t 
+GR
+GR
+GS
+[1 0 0 1 494 358] CT
+0.149 GC
+N
+/f2100444782{4.047 -0.688 M
+4.047 -0.906 4.203 -1.328 QT
+5.313 -3.656 6.281 -5.891 QT
+7.25 -8.125 8.023 -10.242 QT
+8.797 -12.359 9.438 -14.766 QT
+6.875 -14.766 L
+5.406 -14.766 4.141 -13.852 QT
+2.875 -12.938 2.031 -11.531 QT
+1.953 -11.375 1.797 -11.375 QT
+1.328 -11.375 L
+0.953 -11.375 0.953 -11.766 QT
+0.953 -11.844 1.031 -12 QT
+2.344 -14.219 3.836 -15.734 QT
+5.328 -17.25 7.203 -17.25 QT
+21.719 -17.25 L
+22.125 -17.25 22.422 -16.977 QT
+22.719 -16.703 22.719 -16.234 QT
+22.719 -15.641 22.297 -15.203 QT
+21.875 -14.766 21.297 -14.766 QT
+16.188 -14.766 L
+15.547 -11.625 15.484 -8.641 QT
+15.484 -4.781 16.844 -1.688 QT
+16.953 -1.453 16.953 -1.188 QT
+16.953 -0.766 16.703 -0.391 QT
+16.453 -0.016 16.047 0.219 QT
+15.641 0.453 15.203 0.453 QT
+14.141 0.453 13.75 -1.266 QT
+13.359 -2.984 13.359 -4.609 QT
+13.359 -6.891 13.75 -9.016 QT
+14.141 -11.141 15 -14.766 QT
+10.641 -14.766 L
+7.484 -1.953 6.844 -0.641 QT
+6.266 0.453 5.281 0.453 QT
+4.781 0.453 4.414 0.125 QT
+4.047 -0.203 4.047 -0.688 QT
+cp}def
+f2100444782
+f
+GR
+GS
+[1 0 0 1 309.00018 367] CT
+0.149 GC
+N
+/f-311893042{-9.136 35.694 M
+-8.355 36.288 -6.949 36.288 QT
+-5.574 36.288 -4.519 34.968 QT
+-3.464 33.647 -3.074 32.085 QT
+-1.074 24.288 L
+-0.605 22.163 -0.605 21.382 QT
+-0.605 20.288 -1.214 19.468 QT
+-1.824 18.647 -2.933 18.647 QT
+-4.324 18.647 -5.55 19.522 QT
+-6.777 20.397 -7.613 21.741 QT
+-8.449 23.085 -8.792 24.46 QT
+-8.87 24.741 -9.136 24.741 QT
+-9.667 24.741 L
+-10.011 24.741 -10.011 24.319 QT
+-10.011 24.194 L
+-9.589 22.569 -8.558 21.007 QT
+-7.527 19.444 -6.035 18.483 QT
+-4.542 17.522 -2.839 17.522 QT
+-1.23 17.522 0.067 18.382 QT
+1.364 19.241 1.911 20.71 QT
+2.661 19.366 3.833 18.444 QT
+5.005 17.522 6.395 17.522 QT
+7.348 17.522 8.333 17.85 QT
+9.317 18.179 9.942 18.866 QT
+10.567 19.554 10.567 20.585 QT
+10.567 21.71 9.848 22.515 QT
+9.13 23.319 8.005 23.319 QT
+7.301 23.319 6.825 22.866 QT
+6.348 22.413 6.348 21.725 QT
+6.348 20.804 6.989 20.108 QT
+7.63 19.413 8.505 19.272 QT
+7.708 18.647 6.317 18.647 QT
+4.895 18.647 3.856 19.96 QT
+2.817 21.272 2.38 22.882 QT
+0.442 30.663 L
+-0.027 32.429 -0.027 33.569 QT
+-0.027 34.679 0.606 35.483 QT
+1.239 36.288 2.301 36.288 QT
+4.364 36.288 5.981 34.475 QT
+7.598 32.663 8.114 30.491 QT
+8.208 30.241 8.458 30.241 QT
+9.005 30.241 L
+9.176 30.241 9.278 30.358 QT
+9.38 30.475 9.38 30.616 QT
+9.38 30.663 9.348 30.757 QT
+8.723 33.366 6.723 35.413 QT
+4.723 37.46 2.208 37.46 QT
+0.598 37.46 -0.699 36.585 QT
+-1.995 35.71 -2.542 34.225 QT
+-3.23 35.522 -4.441 36.491 QT
+-5.652 37.46 -7.027 37.46 QT
+-7.98 37.46 -8.98 37.124 QT
+-9.98 36.788 -10.597 36.1 QT
+-11.214 35.413 -11.214 34.366 QT
+-11.214 33.335 -10.495 32.483 QT
+-9.777 31.632 -8.699 31.632 QT
+-7.98 31.632 -7.48 32.069 QT
+-6.98 32.507 -6.98 33.225 QT
+-6.98 34.147 -7.597 34.835 QT
+-8.214 35.522 -9.136 35.694 QT
+cp}def
+f-311893042
+f
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 308.5 M
+111 31.5 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 308.5 M
+114.955 308.5 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 174.62 M
+114.955 174.62 L
+S
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+111 40.74 M
+114.955 40.74 L
+S
+GR
+GS
+[1 0 0 1 78 190] CT
+0.149 GC
+N
+f2100444782
+f
+GR
+GS
+[1 0 0 1 55 56] CT
+0.149 GC
+/Helvetica 40 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(2) t 
+GR
+GR
+GS
+[1 0 0 1 78 56] CT
+0.149 GC
+N
+f2100444782
+f
+GR
+GS
+[0 -1 1 0 53 169.99986] CT
+0.149 GC
+N
+/f1262807996{-3.845 -15.34 M
+-5.845 -15.34 -7.048 -16.801 QT
+-8.251 -18.262 -8.712 -20.325 QT
+-9.173 -22.387 -9.173 -24.418 QT
+-9.173 -24.45 L
+-9.173 -26.653 -8.759 -29.012 QT
+-8.345 -31.371 -7.548 -33.723 QT
+-6.751 -36.075 -5.83 -37.934 QT
+-5.173 -39.215 -4.158 -40.809 QT
+-3.142 -42.403 -1.884 -43.785 QT
+-0.626 -45.168 0.827 -46.02 QT
+2.28 -46.871 3.764 -46.871 QT
+3.795 -46.871 L
+5.389 -46.871 6.452 -45.989 QT
+7.514 -45.106 8.108 -43.731 QT
+8.702 -42.356 8.936 -40.785 QT
+9.17 -39.215 9.17 -37.793 QT
+9.17 -34.465 8.272 -30.996 QT
+7.374 -27.528 5.78 -24.278 QT
+5.17 -23.059 4.108 -21.403 QT
+3.045 -19.746 1.858 -18.442 QT
+0.67 -17.137 -0.814 -16.239 QT
+-2.298 -15.34 -3.798 -15.34 QT
+-3.845 -15.34 L
+cp
+-3.767 -16.512 M
+-2.298 -16.512 -0.955 -18.067 QT
+0.389 -19.621 1.397 -21.848 QT
+2.405 -24.075 3.17 -26.403 QT
+3.936 -28.731 4.295 -30.371 QT
+-4.689 -30.371 L
+-5.376 -27.59 -5.759 -25.582 QT
+-6.142 -23.575 -6.142 -21.637 QT
+-6.142 -16.512 -3.767 -16.512 QT
+cp
+-4.345 -31.918 M
+4.686 -31.918 L
+5.155 -33.84 5.436 -35.145 QT
+5.717 -36.45 5.905 -37.887 QT
+6.092 -39.325 6.092 -40.575 QT
+6.092 -45.731 3.764 -45.731 QT
+0.967 -45.731 -1.064 -41.231 QT
+-3.095 -36.731 -4.345 -31.918 QT
+cp}def
+f1262807996
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+2.5 0 M
+2.5 -1.381 1.381 -2.5 0 -2.5 C
+-1.381 -2.5 -2.5 -1.381 -2.5 0 C
+-2.5 1.381 -1.381 2.5 0 2.5 C
+1.381 2.5 2.5 1.381 2.5 0 C
+cp
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+/f-1394982183{2.5 0 M
+2.5 -1.381 1.381 -2.5 0 -2.5 C
+-1.381 -2.5 -2.5 -1.381 -2.5 0 C
+-2.5 1.381 -1.381 2.5 0 2.5 C
+1.381 2.5 2.5 1.381 2.5 0 C
+cp}def
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 255.67442 89.1117] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 447.06992 222.99188] CT
+0 0 1 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 170.03572 261.02222] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 439.4519 213.43393] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.23404 238.90216] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 368.24414 127.77975] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 401.39417 204.4882] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 474.11826 300.23438] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 151.24998 261.93323] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 171.16109 285.28482] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 373.19043 154.87549] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 145.463 44.818] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 187.58545 291.07217] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 146.74153 45.20108] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 246.58681 73.21609] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 179.37692 287.91113] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 379.80753 156.04454] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 444.98569 232.45117] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 327.49188 133.03236] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 435.87689 215.98132] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 327.35495 166.53273] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 433.66443 213.20821] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 398.89783 142.49051] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 212.49687 66.23782] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 405.32974 145.72595] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 240.50789 53.03573] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 431.7406 186.633] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 187.36035 289.58456] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 392.74539 204.16647] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 252.82466 95.05602] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 347.8967 127.54173] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 206.59354 293.22922] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 344.39087 128.319] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 218.25648 287.3696] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 376.0018 156.40866] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 362.68317 149.15628] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.01651 239.40669] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 192.89334 272.12048] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 436.93445 199.48718] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 319.56805 150.81841] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 247.30756 72.07113] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 168.79309 277.85883] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 419.07401 158.30441] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 392.16043 144.7825] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 363.54849 152.04663] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 130.00504 301.17511] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.23926 240.90308] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 252.10164 91.81596] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 372.7341 201.82574] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 331.29892 175.15254] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 205.62788 292.97107] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 185.47147 290.1489] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 336.38278 175.83199] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 213.70549 68.08778] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 442.74628 222.43237] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 329.75217 132.14626] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.45697 235.92862] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 157.74005 261.30142] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.79201 104.83162] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 438.17169 208.19473] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 258.08749 118.43386] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 405.53387 140.01683] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 325.31378 171.3631] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 178.70358 271.40479] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.25836 239.34619] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 243.48418 59.34351] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 171.85606 285.74283] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 432.14035 211.811] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 246.37611 82.81409] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 242.9323 60.37092] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 272.52759 150.89613] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 185.15874 289.13885] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 390.68445 157.83745] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 424.33975 170.49545] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 146.13794 42.98234] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 367.72867 154.12288] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 439.93173 210.3156] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 329.66876 174.75941] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 230.4193 300.34119] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 139.79289 265.40253] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 182.97124 288.45486] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 126.49763 295.62033] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.8504 239.29214] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.13556 236.87231] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 252.87233 95.18931] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 441.67743 218.35367] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 170.19315 66.72694] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 374.66296 128.2809] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 436.86115 203.00427] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 428.7066 208.93913] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 399.18704 136.20001] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 349.4025 126.91629] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 366.85419 201.02924] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 203.4613 292.43378] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 230.46478 72.07767] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 230.42549 297.59418] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 215.85078 67.94119] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 145.77312 42.65099] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 204.47978 70.46495] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 328.80847 168.66722] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 180.91191 289.52438] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.23239 231.14803] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 393.54654 204.43324] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 437.14297 215.41159] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 440.00974 216.27232] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.27148 239.40446] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 187.73186 263.01794] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 228.71898 298.0401] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 363.16959 187.17471] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.33353 105.17843] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 198.21028 266.13321] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 408.11044 203.17348] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 131.43089 272.8031] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 337.52756 129.3875] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 325.55746 134.46619] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.53384 105.57301] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 190.02284 291.21716] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.33017 105.00739] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 174.68271 287.28421] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 248.6404 84.126] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 309.90091 186.22398] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 245.00749 82.90805] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 429.72379 192.73772] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.11295 102.46481] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 436.62552 217.14641] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 346.22702 127.38768] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 206.70888 70.97437] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 397.02548 146.71239] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 198.8199 291.50458] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 183.69023 271.09021] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 331.75439 130.98209] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 141.83267 307.06104] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 440.3671 219.34613] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 328.05463 167.67162] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 160.50626 261.35223] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 390.53314 204.017] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 345.26071 127.59126] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 396.3371 134.79356] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 252.39468 93.76158] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 198.41692 70.59718] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 346.03122 127.48567] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 251.71481 90.11074] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 146.54631 262.7652] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 212.75563 279.05533] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 174.73653 285.40884] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 247.73444 73.63655] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 407.96481 203.38866] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 150.48 47.41587] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 125.99883 294.55612] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 234.50615 74.95483] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 128.94832 288.62064] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 208.93684 270.69458] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 381.2793 155.98463] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 343.00223 181.40964] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 400.32452 143.13426] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 182.8264 262.08957] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 224.16685 72.03681] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 247.70065 74.08856] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.96246 239.5166] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 374.06638 137.23439] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 425.60205 172.6346] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 128.24452 284.61319] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 439.53082 218.61758] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 254.22649 104.90152] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 324.83081 136.66942] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 322.13501 158.9306] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 446.20282 238.6772] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 147.161 44.04502] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 410.02255 153.76906] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 343.04471 128.20232] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 253.08936 101.42123] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 365.20233 151.0065] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 445.14346 237.5825] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 177.88011 261.38211] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 436.55975 198.21179] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 128.75845 282.84787] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 359.89185 144.96393] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 389.38751 204.42966] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 235.77879 306.96588] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 168.67087 277.42749] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 385.14209 156.93886] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 247.60156 87.71403] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 228.09947 73.41129] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 380.05417 129.34035] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 243.8967 81.27413] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 433.21753 213.14687] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 143.19505 263.72787] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 248.52728 76.77925] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 435.43497 213.58424] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 185.76605 290.7959] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 360.2052 145.42142] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 137.72783 302.77588] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 364.15717 152.40375] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 427.77298 174.31255] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 186.3598 271.23273] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 166.95486 280.67142] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 250.14543 83.26786] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 337.8053 177.17867] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 432.01382 211.64265] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 448.09814 248.48856] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 379.59705 202.63596] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+[1 0 0 1 439.5773 222.89134] CT
+1 0 0 RC
+N
+f-1394982183
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+440 157.42 M
+421.966 142.193 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+422.221 147.317 M
+417 138 L
+421.966 142.193 L
+422.221 147.317 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+417 138 M
+427.06 141.586 L
+421.966 142.193 L
+417 138 L
+S
+GR
+GS
+N
+/f-367934348{417 138 M
+422.221 147.317 L
+421.966 142.193 L
+427.06 141.586 L
+cp}def
+f-367934348
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+318 118.42 M
+308.595 132.585 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+313.655 131.743 M
+305 138 L
+308.595 132.585 L
+313.655 131.743 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+305 138 M
+307.407 127.595 L
+308.595 132.585 L
+305 138 L
+S
+GR
+GS
+N
+/f-1968941488{305 138 M
+313.655 131.743 L
+308.595 132.585 L
+307.407 127.595 L
+cp}def
+f-1968941488
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+330 204.42 M
+353.651 209.607 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+351.036 205.195 M
+360 211 L
+353.651 209.607 L
+351.036 205.195 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+360 211 M
+349.429 212.521 L
+353.651 209.607 L
+360 211 L
+S
+GR
+GS
+N
+/f-98050786{360 211 M
+351.036 205.195 L
+353.651 209.607 L
+349.429 212.521 L
+cp}def
+f-98050786
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+237 280.42 M
+218.26 266.818 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+218.89 271.909 M
+213 263 L
+218.26 266.818 L
+218.89 271.909 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+213 263 M
+223.296 265.839 L
+218.26 266.818 L
+213 263 L
+S
+GR
+GS
+N
+/f-1179575990{213 263 M
+218.89 271.909 L
+218.26 266.818 L
+223.296 265.839 L
+cp}def
+f-1179575990
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+164 250.42 M
+149.408 252.908 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+153.488 256.016 M
+143 254 L
+149.408 252.908 L
+153.488 256.016 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+143 254 M
+152.228 248.623 L
+149.408 252.908 L
+143 254 L
+S
+GR
+GS
+N
+/f56052375{143 254 M
+153.488 256.016 L
+149.408 252.908 L
+152.228 248.623 L
+cp}def
+f56052375
+f
+GR
+GS
+1 LJ
+0.5 LW
+N
+119 277.42 M
+120.371 291.53 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+123.765 287.684 M
+121 298 L
+120.371 291.53 L
+123.765 287.684 L
+S
+GR
+GS
+1 LJ
+0.5 LW
+N
+121 298 M
+116.3 288.41 L
+120.371 291.53 L
+121 298 L
+S
+GR
+GS
+N
+/f1856549710{121 298 M
+123.765 287.684 L
+120.371 291.53 L
+116.3 288.41 L
+cp}def
+f1856549710
+f
+GR
+%%Trailer
+%%Pages: 1
+%%EOF

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "1D Swarmalator Model: attractive and repulsive interactions"
+abstract: >-
+  MATLAB code reproducing the numerics and analysis of "Attractive and
+  repulsive interactions in the one-dimensional swarmalator model"
+  (Phys. Rev. E 108, 064214, 2023), including all seven collective states,
+  the (p, Kn) phase diagram, and the linear-stability boundaries.
+type: software
+license: MIT
+authors:
+  - family-names: Hao
+    given-names: Baoli
+    affiliation: "Department of Applied Mathematics, Illinois Institute of Technology"
+    email: bhao2@hawk.iit.edu
+  - family-names: Zhong
+    given-names: Ming
+    affiliation: "Department of Applied Mathematics, Illinois Institute of Technology"
+  - family-names: "O'Keeffe"
+    given-names: Kevin
+    affiliation: "Senseable City Lab, Massachusetts Institute of Technology"
+keywords:
+  - swarmalators
+  - coupled oscillators
+  - synchronization
+  - collective behavior
+  - Kuramoto model
+preferred-citation:
+  type: article
+  title: "Attractive and repulsive interactions in the one-dimensional swarmalator model"
+  authors:
+    - family-names: Hao
+      given-names: Baoli
+    - family-names: Zhong
+      given-names: Ming
+    - family-names: "O'Keeffe"
+      given-names: Kevin
+  journal: "Physical Review E"
+  volume: 108
+  issue: 6
+  start: 064214
+  year: 2023
+  month: 12
+  doi: 10.1103/PhysRevE.108.064214

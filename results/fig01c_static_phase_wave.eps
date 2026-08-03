@@ -1,0 +1,4545 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: (MATLAB, The Mathworks, Inc. Version 9.12.0.1884302 \(R2022a\). Operating System: Mac OS X)
+%%Title: /Users/abraham/Downloads/Flocking-main/code/phase_wave.eps
+%%CreationDate: 2023-08-23T19:51:17
+%%Pages: (atend)
+%%BoundingBox:     0     0   560   420
+%%LanguageLevel: 3
+%%EndComments
+%%BeginProlog
+%%BeginResource: procset (Apache XML Graphics Std ProcSet) 1.2 0
+%%Version: 1.2 0
+%%Copyright: (Copyright 2001-2003,2010 The Apache Software Foundation. License terms: http://www.apache.org/licenses/LICENSE-2.0)
+/bd{bind def}bind def
+/ld{load def}bd
+/GR/grestore ld
+/GS/gsave ld
+/RM/rmoveto ld
+/C/curveto ld
+/t/show ld
+/L/lineto ld
+/ML/setmiterlimit ld
+/CT/concat ld
+/f/fill ld
+/N/newpath ld
+/S/stroke ld
+/CC/setcmykcolor ld
+/A/ashow ld
+/cp/closepath ld
+/RC/setrgbcolor ld
+/LJ/setlinejoin ld
+/GC/setgray ld
+/LW/setlinewidth ld
+/M/moveto ld
+/re {4 2 roll M
+1 index 0 rlineto
+0 exch rlineto
+neg 0 rlineto
+cp } bd
+/_ctm matrix def
+/_tm matrix def
+/BT { _ctm currentmatrix pop matrix _tm copy pop 0 0 moveto } bd
+/ET { _ctm setmatrix } bd
+/iTm { _ctm setmatrix _tm concat } bd
+/Tm { _tm astore pop iTm 0 0 moveto } bd
+/ux 0.0 def
+/uy 0.0 def
+/F {
+  /Tp exch def
+  /Tf exch def
+  Tf findfont Tp scalefont setfont
+  /cf Tf def  /cs Tp def
+} bd
+/ULS {currentpoint /uy exch def /ux exch def} bd
+/ULE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add moveto  Tcx uy To add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/OLE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add cs add moveto Tcx uy To add cs add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/SOE {
+  /Tcx currentpoint pop def
+  gsave
+  newpath
+  cf findfont cs scalefont dup
+  /FontMatrix get 0 get /Ts exch def /FontInfo get dup
+  /UnderlinePosition get Ts mul /To exch def
+  /UnderlineThickness get Ts mul /Tt exch def
+  ux uy To add cs 10 mul 26 idiv add moveto Tcx uy To add cs 10 mul 26 idiv add lineto
+  Tt setlinewidth stroke
+  grestore
+} bd
+/QT {
+/Y22 exch store
+/X22 exch store
+/Y21 exch store
+/X21 exch store
+currentpoint
+/Y21 load 2 mul add 3 div exch
+/X21 load 2 mul add 3 div exch
+/X21 load 2 mul /X22 load add 3 div
+/Y21 load 2 mul /Y22 load add 3 div
+/X22 load /Y22 load curveto
+} bd
+/SSPD {
+dup length /d exch dict def
+{
+/v exch def
+/k exch def
+currentpagedevice k known {
+/cpdv currentpagedevice k get def
+v cpdv ne {
+/upd false def
+/nullv v type /nulltype eq def
+/nullcpdv cpdv type /nulltype eq def
+nullv nullcpdv or
+{
+/upd true def
+} {
+/sametype v type cpdv type eq def
+sametype {
+v type /arraytype eq {
+/vlen v length def
+/cpdvlen cpdv length def
+vlen cpdvlen eq {
+0 1 vlen 1 sub {
+/i exch def
+/obj v i get def
+/cpdobj cpdv i get def
+obj cpdobj ne {
+/upd true def
+exit
+} if
+} for
+} {
+/upd true def
+} ifelse
+} {
+v type /dicttype eq {
+v {
+/dv exch def
+/dk exch def
+/cpddv cpdv dk get def
+dv cpddv ne {
+/upd true def
+exit
+} if
+} forall
+} {
+/upd true def
+} ifelse
+} ifelse
+} if
+} ifelse
+upd true eq {
+d k v put
+} if
+} if
+} if
+} forall
+d length 0 gt {
+d setpagedevice
+} if
+} bd
+/RE { % /NewFontName [NewEncodingArray] /FontName RE -
+  findfont dup length dict begin
+  {
+    1 index /FID ne
+    {def} {pop pop} ifelse
+  } forall
+  /Encoding exch def
+  /FontName 1 index def
+  currentdict definefont pop
+  end
+} bind def
+%%EndResource
+%%BeginResource: procset (Apache XML Graphics EPS ProcSet) 1.0 0
+%%Version: 1.0 0
+%%Copyright: (Copyright 2002-2003 The Apache Software Foundation. License terms: http://www.apache.org/licenses/LICENSE-2.0)
+/BeginEPSF { %def
+/b4_Inc_state save def         % Save state for cleanup
+/dict_count countdictstack def % Count objects on dict stack
+/op_count count 1 sub def      % Count objects on operand stack
+userdict begin                 % Push userdict on dict stack
+/showpage { } def              % Redefine showpage, { } = null proc
+0 setgray 0 setlinecap         % Prepare graphics state
+1 setlinewidth 0 setlinejoin
+10 setmiterlimit [ ] 0 setdash newpath
+/languagelevel where           % If level not equal to 1 then
+{pop languagelevel             % set strokeadjust and
+1 ne                           % overprint to their defaults.
+{false setstrokeadjust false setoverprint
+} if
+} if
+} bd
+/EndEPSF { %def
+count op_count sub {pop} repeat            % Clean up stacks
+countdictstack dict_count sub {end} repeat
+b4_Inc_state restore
+} bd
+%%EndResource
+%FOPBeginFontDict
+%%IncludeResource: font Courier-Oblique
+%%IncludeResource: font Courier-BoldOblique
+%%IncludeResource: font Courier-Bold
+%%IncludeResource: font ZapfDingbats
+%%IncludeResource: font Symbol
+%%IncludeResource: font Helvetica
+%%IncludeResource: font Helvetica-Oblique
+%%IncludeResource: font Helvetica-Bold
+%%IncludeResource: font Helvetica-BoldOblique
+%%IncludeResource: font Times-Roman
+%%IncludeResource: font Times-Italic
+%%IncludeResource: font Times-Bold
+%%IncludeResource: font Times-BoldItalic
+%%IncludeResource: font Courier
+%FOPEndFontDict
+%%BeginResource: encoding WinAnsiEncoding
+/WinAnsiEncoding [
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /.notdef /.notdef /.notdef
+/.notdef /.notdef /space /exclam /quotedbl
+/numbersign /dollar /percent /ampersand /quotesingle
+/parenleft /parenright /asterisk /plus /comma
+/hyphen /period /slash /zero /one
+/two /three /four /five /six
+/seven /eight /nine /colon /semicolon
+/less /equal /greater /question /at
+/A /B /C /D /E
+/F /G /H /I /J
+/K /L /M /N /O
+/P /Q /R /S /T
+/U /V /W /X /Y
+/Z /bracketleft /backslash /bracketright /asciicircum
+/underscore /quoteleft /a /b /c
+/d /e /f /g /h
+/i /j /k /l /m
+/n /o /p /q /r
+/s /t /u /v /w
+/x /y /z /braceleft /bar
+/braceright /asciitilde /bullet /Euro /bullet
+/quotesinglbase /florin /quotedblbase /ellipsis /dagger
+/daggerdbl /circumflex /perthousand /Scaron /guilsinglleft
+/OE /bullet /Zcaron /bullet /bullet
+/quoteleft /quoteright /quotedblleft /quotedblright /bullet
+/endash /emdash /asciitilde /trademark /scaron
+/guilsinglright /oe /bullet /zcaron /Ydieresis
+/space /exclamdown /cent /sterling /currency
+/yen /brokenbar /section /dieresis /copyright
+/ordfeminine /guillemotleft /logicalnot /sfthyphen /registered
+/macron /degree /plusminus /twosuperior /threesuperior
+/acute /mu /paragraph /middot /cedilla
+/onesuperior /ordmasculine /guillemotright /onequarter /onehalf
+/threequarters /questiondown /Agrave /Aacute /Acircumflex
+/Atilde /Adieresis /Aring /AE /Ccedilla
+/Egrave /Eacute /Ecircumflex /Edieresis /Igrave
+/Iacute /Icircumflex /Idieresis /Eth /Ntilde
+/Ograve /Oacute /Ocircumflex /Otilde /Odieresis
+/multiply /Oslash /Ugrave /Uacute /Ucircumflex
+/Udieresis /Yacute /Thorn /germandbls /agrave
+/aacute /acircumflex /atilde /adieresis /aring
+/ae /ccedilla /egrave /eacute /ecircumflex
+/edieresis /igrave /iacute /icircumflex /idieresis
+/eth /ntilde /ograve /oacute /ocircumflex
+/otilde /odieresis /divide /oslash /ugrave
+/uacute /ucircumflex /udieresis /yacute /thorn
+/ydieresis
+] def
+%%EndResource
+%FOPBeginFontReencode
+/Courier-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-Oblique exch definefont pop
+/Courier-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-BoldOblique exch definefont pop
+/Courier-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier-Bold exch definefont pop
+/Helvetica findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica exch definefont pop
+/Helvetica-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-Oblique exch definefont pop
+/Helvetica-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-Bold exch definefont pop
+/Helvetica-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Helvetica-BoldOblique exch definefont pop
+/Times-Roman findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Roman exch definefont pop
+/Times-Italic findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Italic exch definefont pop
+/Times-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-Bold exch definefont pop
+/Times-BoldItalic findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Times-BoldItalic exch definefont pop
+/Courier findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+end
+/Courier exch definefont pop
+%FOPEndFontReencode
+%%EndProlog
+%%Page: 1 1
+%%PageBoundingBox: 0 0 560 420
+%%BeginPageSetup
+[1 0 0 -1 0 420] CT
+%%EndPageSetup
+GS
+1 GC
+N
+0 0 560 420 re
+f
+GR
+GS
+1 GC
+N
+0 0 560 420 re
+f
+GR
+GS
+1 GC
+N
+73 373.9 M
+507 373.9 L
+507 31.6 L
+73 31.6 L
+cp
+f
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+73 202.75 M
+507 202.75 L
+S
+GR
+GS
+[1 0 0 1 471 172] CT
+0.149 GC
+/Helvetica 32 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(x) t 
+GR
+GR
+GS
+[1 0 0 1 488 188] CT
+0.149 GC
+/Helvetica 25.6 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(1) t 
+GR
+GR
+GS
+0.149 GC
+2 setlinecap
+1 LJ
+0.5 LW
+N
+290 373.9 M
+290 31.6 L
+S
+GR
+GS
+[1 0 0 1 298 67] CT
+0.149 GC
+/Helvetica 32 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(x) t 
+GR
+GR
+GS
+[1 0 0 1 315 83] CT
+0.149 GC
+/Helvetica 25.6 F
+GS
+[1 0 0 1 0 0] CT
+0 0 moveto 
+1 -1 scale
+(2) t 
+GR
+GR
+GS
+1 LJ
+0.5 LW
+N
+317.82 371.618 M
+316.04 371.906 L
+313.147 372.324 L
+310.253 372.694 L
+307.36 373.014 L
+304.467 373.284 L
+301.573 373.506 L
+298.68 373.678 L
+295.787 373.802 L
+292.893 373.875 L
+290 373.9 L
+287.107 373.875 L
+284.213 373.802 L
+281.32 373.678 L
+278.427 373.506 L
+275.533 373.284 L
+272.64 373.014 L
+269.747 372.694 L
+266.853 372.324 L
+263.96 371.906 L
+262.18 371.618 L
+261.067 371.436 L
+258.173 370.911 L
+255.28 370.337 L
+252.387 369.714 L
+250.765 369.336 L
+249.493 369.036 L
+246.6 368.302 L
+243.707 367.518 L
+242.1 367.054 L
+240.813 366.678 L
+237.92 365.78 L
+235.027 364.831 L
+234.857 364.772 L
+232.133 363.817 L
+229.24 362.75 L
+228.567 362.49 L
+226.347 361.619 L
+223.453 360.431 L
+222.932 360.208 L
+220.56 359.176 L
+217.803 357.926 L
+217.667 357.863 L
+214.773 356.477 L
+213.099 355.644 L
+211.88 355.028 L
+208.987 353.511 L
+208.713 353.362 L
+206.093 351.917 L
+204.628 351.08 L
+203.2 350.252 L
+200.775 348.798 L
+200.307 348.513 L
+197.413 346.693 L
+197.14 346.516 L
+194.52 344.788 L
+193.704 344.234 L
+191.627 342.799 L
+190.435 341.952 L
+188.733 340.721 L
+187.32 339.67 L
+185.84 338.55 L
+184.346 337.388 L
+182.947 336.281 L
+181.501 335.106 L
+180.053 333.909 L
+178.775 332.824 L
+177.16 331.429 L
+176.16 330.542 L
+174.267 328.834 L
+173.646 328.26 L
+171.373 326.118 L
+171.228 325.978 L
+168.908 323.696 L
+168.48 323.267 L
+166.674 321.414 L
+165.587 320.276 L
+164.519 319.132 L
+162.693 317.139 L
+162.435 316.85 L
+160.433 314.568 L
+159.8 313.832 L
+158.501 312.286 L
+156.907 310.35 L
+156.628 310.004 L
+154.828 307.722 L
+154.013 306.667 L
+153.087 305.44 L
+151.4 303.158 L
+151.12 302.77 L
+149.78 300.876 L
+148.227 298.628 L
+148.204 298.594 L
+146.695 296.312 L
+145.333 294.202 L
+145.224 294.03 L
+143.817 291.748 L
+142.444 289.466 L
+142.44 289.458 L
+141.134 287.184 L
+139.858 284.902 L
+139.547 284.329 L
+138.635 282.62 L
+137.452 280.338 L
+136.653 278.75 L
+136.311 278.056 L
+135.217 275.774 L
+134.157 273.492 L
+133.76 272.608 L
+133.143 271.21 L
+132.169 268.928 L
+131.227 266.646 L
+130.867 265.739 L
+130.329 264.364 L
+129.47 262.082 L
+128.643 259.8 L
+127.973 257.877 L
+127.851 257.518 L
+127.102 255.236 L
+126.385 252.954 L
+125.7 250.672 L
+125.08 248.504 L
+125.048 248.39 L
+124.437 246.108 L
+123.858 243.826 L
+123.311 241.544 L
+122.794 239.262 L
+122.309 236.98 L
+122.187 236.365 L
+121.861 234.698 L
+121.445 232.416 L
+121.061 230.134 L
+120.707 227.852 L
+120.384 225.57 L
+120.092 223.288 L
+119.83 221.006 L
+119.599 218.724 L
+119.399 216.442 L
+119.293 215.011 L
+119.231 214.16 L
+119.095 211.878 L
+118.989 209.596 L
+118.914 207.314 L
+118.868 205.032 L
+118.853 202.75 L
+118.868 200.468 L
+118.914 198.186 L
+118.989 195.904 L
+119.095 193.622 L
+119.231 191.34 L
+119.293 190.489 L
+119.399 189.058 L
+119.599 186.776 L
+119.83 184.494 L
+120.092 182.212 L
+120.384 179.93 L
+120.707 177.648 L
+121.061 175.366 L
+121.445 173.084 L
+121.861 170.802 L
+122.187 169.135 L
+122.309 168.52 L
+122.794 166.238 L
+123.311 163.956 L
+123.858 161.674 L
+124.437 159.392 L
+125.048 157.11 L
+125.08 156.996 L
+125.7 154.828 L
+126.385 152.546 L
+127.102 150.264 L
+127.851 147.982 L
+127.973 147.623 L
+128.643 145.7 L
+129.47 143.418 L
+130.329 141.136 L
+130.867 139.761 L
+131.227 138.854 L
+132.169 136.572 L
+133.143 134.29 L
+133.76 132.892 L
+134.157 132.008 L
+135.217 129.726 L
+136.311 127.444 L
+136.653 126.75 L
+137.452 125.162 L
+138.635 122.88 L
+139.547 121.171 L
+139.858 120.598 L
+141.134 118.316 L
+142.44 116.042 L
+142.444 116.034 L
+143.817 113.752 L
+145.224 111.47 L
+145.333 111.298 L
+146.695 109.188 L
+148.204 106.906 L
+148.227 106.872 L
+149.78 104.624 L
+151.12 102.73 L
+151.4 102.342 L
+153.087 100.06 L
+154.013 98.833 L
+154.828 97.778 L
+156.628 95.496 L
+156.907 95.15 L
+158.501 93.214 L
+159.8 91.668 L
+160.433 90.932 L
+162.435 88.65 L
+162.693 88.361 L
+164.519 86.368 L
+165.587 85.224 L
+166.674 84.086 L
+168.48 82.233 L
+168.908 81.804 L
+171.228 79.522 L
+171.373 79.382 L
+173.646 77.24 L
+174.267 76.666 L
+176.16 74.958 L
+177.16 74.071 L
+178.775 72.676 L
+180.053 71.591 L
+181.501 70.394 L
+182.947 69.219 L
+184.346 68.112 L
+185.84 66.95 L
+187.32 65.83 L
+188.733 64.779 L
+190.435 63.548 L
+191.627 62.701 L
+193.704 61.266 L
+194.52 60.712 L
+197.14 58.984 L
+197.413 58.807 L
+200.307 56.987 L
+200.775 56.702 L
+203.2 55.248 L
+204.628 54.42 L
+206.093 53.583 L
+208.713 52.138 L
+208.987 51.989 L
+211.88 50.472 L
+213.099 49.856 L
+214.773 49.023 L
+217.667 47.637 L
+217.803 47.574 L
+220.56 46.324 L
+222.932 45.292 L
+223.453 45.069 L
+226.347 43.881 L
+228.567 43.01 L
+229.24 42.75 L
+232.133 41.683 L
+234.857 40.728 L
+235.027 40.669 L
+237.92 39.72 L
+240.813 38.822 L
+242.1 38.446 L
+243.707 37.982 L
+246.6 37.198 L
+249.493 36.464 L
+250.765 36.164 L
+252.387 35.786 L
+255.28 35.163 L
+258.173 34.589 L
+261.067 34.064 L
+262.18 33.882 L
+263.96 33.594 L
+266.853 33.176 L
+269.747 32.806 L
+272.64 32.486 L
+275.533 32.216 L
+278.427 31.994 L
+281.32 31.822 L
+284.213 31.698 L
+287.107 31.625 L
+290 31.6 L
+292.893 31.625 L
+295.787 31.698 L
+298.68 31.822 L
+301.573 31.994 L
+304.467 32.216 L
+307.36 32.486 L
+310.253 32.806 L
+313.147 33.176 L
+316.04 33.594 L
+317.82 33.882 L
+318.933 34.064 L
+321.827 34.589 L
+324.72 35.163 L
+327.613 35.786 L
+329.235 36.164 L
+330.507 36.464 L
+333.4 37.198 L
+336.293 37.982 L
+337.9 38.446 L
+339.187 38.822 L
+342.08 39.72 L
+344.973 40.669 L
+345.143 40.728 L
+347.867 41.683 L
+350.76 42.75 L
+351.433 43.01 L
+353.653 43.881 L
+356.547 45.069 L
+357.068 45.292 L
+359.44 46.324 L
+362.197 47.574 L
+362.333 47.637 L
+365.227 49.023 L
+366.901 49.856 L
+368.12 50.472 L
+371.013 51.989 L
+371.287 52.138 L
+373.907 53.583 L
+375.372 54.42 L
+376.8 55.248 L
+379.225 56.702 L
+379.693 56.987 L
+382.587 58.807 L
+382.86 58.984 L
+385.48 60.712 L
+386.296 61.266 L
+388.373 62.701 L
+389.565 63.548 L
+391.267 64.779 L
+392.68 65.83 L
+394.16 66.95 L
+395.654 68.112 L
+397.053 69.219 L
+398.499 70.394 L
+399.947 71.591 L
+401.225 72.676 L
+402.84 74.071 L
+403.84 74.958 L
+405.733 76.666 L
+406.354 77.24 L
+408.627 79.382 L
+408.772 79.522 L
+411.092 81.804 L
+411.52 82.233 L
+413.326 84.086 L
+414.413 85.224 L
+415.481 86.368 L
+417.307 88.361 L
+417.565 88.65 L
+419.567 90.932 L
+420.2 91.668 L
+421.499 93.214 L
+423.093 95.15 L
+423.372 95.496 L
+425.172 97.778 L
+425.987 98.833 L
+426.913 100.06 L
+428.6 102.342 L
+428.88 102.73 L
+430.22 104.624 L
+431.773 106.872 L
+431.796 106.906 L
+433.305 109.188 L
+434.667 111.298 L
+434.776 111.47 L
+436.183 113.752 L
+437.556 116.034 L
+437.56 116.042 L
+438.866 118.316 L
+440.142 120.598 L
+440.453 121.171 L
+441.365 122.88 L
+442.548 125.162 L
+443.347 126.75 L
+443.689 127.444 L
+444.783 129.726 L
+445.843 132.008 L
+446.24 132.892 L
+446.857 134.29 L
+447.831 136.572 L
+448.772 138.854 L
+449.133 139.761 L
+449.671 141.136 L
+450.53 143.418 L
+451.357 145.7 L
+452.027 147.623 L
+452.149 147.982 L
+452.898 150.264 L
+453.615 152.546 L
+454.3 154.828 L
+454.92 156.996 L
+454.952 157.11 L
+455.563 159.392 L
+456.142 161.674 L
+456.689 163.956 L
+457.206 166.238 L
+457.691 168.52 L
+457.813 169.135 L
+458.139 170.802 L
+458.555 173.084 L
+458.939 175.366 L
+459.293 177.648 L
+459.616 179.93 L
+459.908 182.212 L
+460.17 184.494 L
+460.401 186.776 L
+460.601 189.058 L
+460.707 190.489 L
+460.769 191.34 L
+460.905 193.622 L
+461.011 195.904 L
+461.086 198.186 L
+461.132 200.468 L
+461.147 202.75 L
+461.132 205.032 L
+461.086 207.314 L
+461.011 209.596 L
+460.905 211.878 L
+460.769 214.16 L
+460.707 215.011 L
+460.601 216.442 L
+460.401 218.724 L
+460.17 221.006 L
+459.908 223.288 L
+459.616 225.57 L
+459.293 227.852 L
+458.939 230.134 L
+458.555 232.416 L
+458.139 234.698 L
+457.813 236.365 L
+457.691 236.98 L
+457.206 239.262 L
+456.689 241.544 L
+456.142 243.826 L
+455.563 246.108 L
+454.952 248.39 L
+454.92 248.504 L
+454.3 250.672 L
+453.615 252.954 L
+452.898 255.236 L
+452.149 257.518 L
+452.027 257.877 L
+451.357 259.8 L
+450.53 262.082 L
+449.671 264.364 L
+449.133 265.739 L
+448.772 266.646 L
+447.831 268.928 L
+446.857 271.21 L
+446.24 272.608 L
+445.843 273.492 L
+444.783 275.774 L
+443.689 278.056 L
+443.347 278.75 L
+442.548 280.338 L
+441.365 282.62 L
+440.453 284.329 L
+440.142 284.902 L
+438.866 287.184 L
+437.56 289.458 L
+437.556 289.466 L
+436.183 291.748 L
+434.776 294.03 L
+434.667 294.202 L
+433.305 296.312 L
+431.796 298.594 L
+431.773 298.628 L
+430.22 300.876 L
+428.88 302.77 L
+428.6 303.158 L
+426.913 305.44 L
+425.987 306.667 L
+425.172 307.722 L
+423.372 310.004 L
+423.093 310.35 L
+421.499 312.286 L
+420.2 313.832 L
+419.567 314.568 L
+417.565 316.85 L
+417.307 317.139 L
+415.481 319.132 L
+414.413 320.276 L
+413.326 321.414 L
+411.52 323.267 L
+411.092 323.696 L
+408.772 325.978 L
+408.627 326.118 L
+406.354 328.26 L
+405.733 328.834 L
+403.84 330.542 L
+402.84 331.429 L
+401.225 332.824 L
+399.947 333.909 L
+398.499 335.106 L
+397.053 336.281 L
+395.654 337.388 L
+394.16 338.55 L
+392.68 339.67 L
+391.267 340.721 L
+389.565 341.952 L
+388.373 342.799 L
+386.296 344.234 L
+385.48 344.788 L
+382.86 346.516 L
+382.587 346.693 L
+379.693 348.513 L
+379.225 348.798 L
+376.8 350.252 L
+375.372 351.08 L
+373.907 351.917 L
+371.287 353.362 L
+371.013 353.511 L
+368.12 355.028 L
+366.901 355.644 L
+365.227 356.477 L
+362.333 357.863 L
+362.197 357.926 L
+359.44 359.176 L
+357.068 360.208 L
+356.547 360.431 L
+353.653 361.619 L
+351.433 362.49 L
+350.76 362.75 L
+347.867 363.817 L
+345.143 364.772 L
+344.973 364.831 L
+342.08 365.78 L
+339.187 366.678 L
+337.9 367.054 L
+336.293 367.518 L
+333.4 368.302 L
+330.507 369.036 L
+329.235 369.336 L
+327.613 369.714 L
+324.72 370.337 L
+321.827 370.911 L
+318.933 371.436 L
+317.82 371.618 L
+S
+GR
+GS
+[1 0 0 1 119.30711 215.25037] CT
+0.141 0.616 0.902 RC
+N
+4.743 0 M
+4.743 -2.62 2.62 -4.743 0 -4.743 C
+-2.62 -4.743 -4.743 -2.62 -4.743 0 C
+-4.743 2.62 -2.62 4.743 0 4.743 C
+2.62 4.743 4.743 2.62 4.743 0 C
+cp
+f
+GR
+GS
+[1 0 0 1 458.52628 172.89676] CT
+0.996 0.745 0.231 RC
+N
+/f-1068963852{4.743 0 M
+4.743 -2.62 2.62 -4.743 0 -4.743 C
+-2.62 -4.743 -4.743 -2.62 -4.743 0 C
+-4.743 2.62 -2.62 4.743 0 4.743 C
+2.62 4.743 4.743 2.62 4.743 0 C
+cp}def
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 404.05276 330.35992] CT
+0.239 0.149 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 176.91071 74.28548] CT
+0.086 0.745 0.714 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.63031 138.49469] CT
+0.941 0.725 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.66895 138.59015] CT
+0.941 0.725 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 146.69868 296.32913] CT
+0.18 0.514 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 453.03033 254.84061] CT
+0.965 0.863 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 152.67171 304.89334] CT
+0.184 0.502 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 395.55783 68.02857] CT
+0.706 0.773 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 191.35979 342.61575] CT
+0.251 0.424 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.29419 215.07259] CT
+0.141 0.616 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.20571 213.77875] CT
+0.141 0.616 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 124.87802 247.77283] CT
+0.161 0.58 0.925 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.39266 189.13168] CT
+0.122 0.643 0.886 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 350.4202 42.61967] CT
+0.545 0.792 0.314 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.0437 196.71857] CT
+0.996 0.776 0.208 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 296.04703 31.70686] CT
+0.353 0.8 0.467 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.18738 174.56094] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 447.79324 136.46562] CT
+0.933 0.725 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.85079 203.27174] CT
+0.133 0.631 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 170.1714 324.95239] CT
+0.216 0.459 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 294.59195 373.83838] CT
+0.278 0.278 0.925 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 211.09177 354.62433] CT
+0.267 0.388 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 268.07748 33.00982] CT
+0.278 0.796 0.525 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 309.25333 372.8136] CT
+0.278 0.259 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14981 203.00493] CT
+0.992 0.784 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 361.78677 47.38276] CT
+0.588 0.788 0.282 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 155.05466 97.47855] CT
+0.004 0.729 0.769 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 122.9314 165.59621] CT
+0.102 0.671 0.867 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 437.67172 289.26813] CT
+0.957 0.918 0.137 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 242.14938 38.42519] CT
+0.224 0.784 0.58 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 366.36697 355.91791] CT
+0.263 0.192 0.78 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 235.91512 40.37036] CT
+0.212 0.78 0.596 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 321.67664 34.55692] CT
+0.443 0.8 0.388 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 143.01291 115.07381] CT
+0.008 0.714 0.8 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.92084 230.2831] CT
+0.98 0.827 0.18 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 290.10519 373.89996] CT
+0.278 0.286 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 199.06284 347.74225] CT
+0.259 0.412 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 407.78986 78.58128] CT
+0.757 0.761 0.169 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 258.84943 34.45869] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 427.50107 304.66064] CT
+0.961 0.941 0.122 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 354.97812 361.0856] CT
+0.267 0.204 0.812 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 418.60428 89.81966] CT
+0.804 0.749 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 379.64883 348.54236] CT
+0.255 0.176 0.737 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 191.84084 62.54621] CT
+0.133 0.757 0.686 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 434.46484 294.52271] CT
+0.961 0.925 0.133 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 405.65826 76.59341] CT
+0.745 0.765 0.176 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.53272 226.69087] CT
+0.145 0.604 0.91 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 345.15109 40.72938] CT
+0.518 0.796 0.337 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 450.38049 142.99699] CT
+0.949 0.725 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 224.17552 44.76436] CT
+0.192 0.776 0.62 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 396.72144 68.94843] CT
+0.706 0.773 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 202.34824 349.75168] CT
+0.259 0.408 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.2409 174.24232] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 136.57912 126.89251] CT
+0.031 0.706 0.816 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 455.72046 159.98254] CT
+0.98 0.729 0.243 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 202.10519 349.60648] CT
+0.259 0.408 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 436.47647 114.22337] CT
+0.878 0.733 0.165 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 277.20285 32.07911] CT
+0.302 0.796 0.506 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 134.05994 132.21619] CT
+0.051 0.698 0.827 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 334.65665 37.52862] CT
+0.486 0.8 0.357 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 143.36349 114.48867] CT
+0.008 0.714 0.8 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 293.34164 373.86737] CT
+0.278 0.278 0.925 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 404.07419 75.15924] CT
+0.745 0.765 0.176 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 422.75211 310.77408] CT
+0.965 0.953 0.11 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 343.73792 40.2552] CT
+0.518 0.796 0.337 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 241.00682 38.76223] CT
+0.216 0.784 0.588 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 130.09389 141.73888] CT
+0.071 0.69 0.839 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.85427 201.54065] CT
+0.133 0.631 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.21387 184.87354] CT
+0.996 0.761 0.22 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 452.51218 256.43536] CT
+0.965 0.863 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 396.64893 336.60934] CT
+0.243 0.157 0.682 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 329.61502 36.24783] CT
+0.459 0.8 0.376 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.87478 199.83777] CT
+0.129 0.635 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.62686 227.34799] CT
+0.145 0.604 0.91 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 227.61784 362.12625] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 126.85176 151.02985] CT
+0.082 0.686 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 431.8544 298.50833] CT
+0.961 0.937 0.125 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 350.69183 362.77759] CT
+0.267 0.208 0.824 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.2198 191.50529] CT
+0.122 0.643 0.886 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 433.34769 109.24193] CT
+0.867 0.737 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 301.85065 373.48923] CT
+0.278 0.271 0.914 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 147.33093 108.20974] CT
+0 0.722 0.784 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 157.94351 311.62335] CT
+0.188 0.49 0.984 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 281.8735 373.70697] CT
+0.278 0.298 0.937 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 205.32776 54.0122] CT
+0.165 0.765 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 122.16109 236.25262] CT
+0.149 0.592 0.918 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 439.93314 120.21288] CT
+0.898 0.733 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 134.47723 131.30075] CT
+0.043 0.702 0.824 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 380.50867 57.48986] CT
+0.655 0.78 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 142.26205 289.155] CT
+0.176 0.522 0.969 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 181.93973 70.02736] CT
+0.102 0.749 0.706 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 442.26807 280.89575] CT
+0.957 0.906 0.141 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 216.63402 357.37781] CT
+0.271 0.384 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.59094 218.65834] CT
+0.141 0.612 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 334.93454 367.89603] CT
+0.271 0.227 0.859 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.55719 267.18561] CT
+0.961 0.882 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.74661 174.16858] CT
+0.996 0.745 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.08701 211.75392] CT
+0.137 0.62 0.898 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 290.11542 373.89996] CT
+0.278 0.286 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 447.65829 269.35468] CT
+0.961 0.89 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 295.24551 31.68041] CT
+0.353 0.8 0.467 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 143.21942 114.72852] CT
+0.008 0.714 0.8 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 221.6815 45.82675] CT
+0.188 0.773 0.627 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 332.23657 368.60654] CT
+0.275 0.231 0.867 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 429.15735 103.11287] CT
+0.847 0.741 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 231.91989 363.74387] CT
+0.275 0.361 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14911 202.19913] CT
+0.992 0.784 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 205.91856 53.67741] CT
+0.165 0.765 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 172.18147 326.89151] CT
+0.216 0.459 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 443.35779 126.76508] CT
+0.906 0.729 0.18 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.14696 192.67226] CT
+0.125 0.639 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 196.66792 346.21234] CT
+0.259 0.412 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 220.88806 359.32541] CT
+0.271 0.38 0.984 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 328.448 35.97449] CT
+0.459 0.8 0.376 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 154.44849 98.26024] CT
+0.004 0.729 0.769 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 356.45157 360.4729] CT
+0.263 0.2 0.804 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 426.23856 99.15762] CT
+0.835 0.745 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.87097 205.42935] CT
+0.137 0.624 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 324.88974 370.30606] CT
+0.275 0.235 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 141.0634 118.42794] CT
+0.012 0.71 0.804 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 364.14166 357.00735] CT
+0.263 0.192 0.78 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 130.66338 140.26669] CT
+0.071 0.69 0.839 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 439.10669 286.77094] CT
+0.957 0.914 0.141 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 341.51086 39.53556] CT
+0.502 0.796 0.345 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.28601 180.6257] CT
+0.118 0.651 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.11798 183.98312] CT
+0.996 0.761 0.22 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.4582 226.1573] CT
+0.145 0.604 0.91 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.97044 209.16974] CT
+0.137 0.62 0.898 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 334.86548 37.58521] CT
+0.486 0.8 0.357 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 453.43286 151.93645] CT
+0.969 0.725 0.235 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 169.98123 324.76566] CT
+0.216 0.459 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 425.73157 98.49422] CT
+0.827 0.745 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.0592 208.32376] CT
+0.992 0.796 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 351.60205 43.07061] CT
+0.545 0.792 0.314 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.69818 215.17793] CT
+0.992 0.8 0.192 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 130.03802 263.61447] CT
+0.173 0.557 0.941 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 288.21075 31.60935] CT
+0.341 0.8 0.475 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 327.84592 369.66318] CT
+0.275 0.235 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 435.0455 111.89777] CT
+0.867 0.737 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 148.91428 299.63727] CT
+0.18 0.506 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.54626 226.78645] CT
+0.145 0.604 0.91 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 291.04517 373.89682] CT
+0.278 0.278 0.925 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 217.05035 357.57465] CT
+0.271 0.384 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 374.20145 53.74518] CT
+0.627 0.784 0.251 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.09299 198.33237] CT
+0.996 0.776 0.208 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 365.65497 356.27084] CT
+0.263 0.192 0.78 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 454.07492 154.04951] CT
+0.976 0.729 0.239 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 126.42918 152.38225] CT
+0.09 0.682 0.855 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 197.38974 58.82063] CT
+0.153 0.761 0.671 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 374.60257 53.97255] CT
+0.627 0.784 0.251 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 141.17671 287.27191] CT
+0.176 0.529 0.965 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 431.2345 106.07972] CT
+0.859 0.741 0.157 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 362.04385 47.50179] CT
+0.588 0.788 0.282 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 450.01743 263.46857] CT
+0.961 0.875 0.157 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 425.73685 98.50111] CT
+0.827 0.745 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 126.51307 253.38937] CT
+0.165 0.573 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 136.68791 278.82712] CT
+0.176 0.537 0.957 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 186.23116 338.85419] CT
+0.247 0.431 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 398.9812 334.7175] CT
+0.243 0.157 0.682 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 309.01865 32.65998] CT
+0.388 0.8 0.431 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 421.35916 312.46368] CT
+0.969 0.961 0.106 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 415.52136 319.09735] CT
+0.973 0.969 0.09 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 348.57281 41.93475] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 327.55823 35.77185] CT
+0.459 0.8 0.376 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 150.81419 302.34735] CT
+0.18 0.506 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.3919 173.36244] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.04425 222.17348] CT
+0.988 0.812 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 133.83699 132.7112] CT
+0.051 0.698 0.827 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 190.88742 342.28143] CT
+0.251 0.424 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 457.01276 240.15405] CT
+0.976 0.839 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 168.40749 82.30257] CT
+0.047 0.741 0.733 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.58915 172.25233] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.0033 195.50775] CT
+0.125 0.639 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.64551 225.39333] CT
+0.984 0.82 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 187.21358 65.90237] CT
+0.122 0.753 0.694 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 435.67358 292.59167] CT
+0.961 0.925 0.133 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 302.35535 32.04655] CT
+0.376 0.8 0.443 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 271.77332 372.9267] CT
+0.278 0.306 0.945 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.9992 222.55023] CT
+0.145 0.608 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 164.05824 318.64215] CT
+0.2 0.478 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 126.14829 153.30368] CT
+0.09 0.682 0.855 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 283.73611 373.78534] CT
+0.278 0.29 0.933 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.93613 208.1792] CT
+0.137 0.624 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 317.12579 33.76328] CT
+0.416 0.8 0.412 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 173.39758 328.03445] CT
+0.224 0.455 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 303.33731 373.37955] CT
+0.278 0.263 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 216.2972 357.21753] CT
+0.271 0.384 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 283.91196 31.70832] CT
+0.329 0.8 0.486 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 182.8517 69.29002] CT
+0.114 0.753 0.698 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.08326 223.25912] CT
+0.145 0.608 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 263.57056 371.84705] CT
+0.278 0.318 0.953 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14789 203.59747] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 123.4421 242.13007] CT
+0.153 0.588 0.922 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 360.98364 47.01418] CT
+0.588 0.788 0.282 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 236.82462 365.42975] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 319.78055 371.28915] CT
+0.275 0.247 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 175.75746 330.19003] CT
+0.224 0.455 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 235.37599 364.9491] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 173.50932 328.1384] CT
+0.224 0.455 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 226.12459 361.53366] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 368.74838 50.79272] CT
+0.6 0.788 0.271 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 266.36545 372.26025] CT
+0.278 0.314 0.949 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.47858 178.88924] CT
+0.996 0.757 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 183.97887 337.10715] CT
+0.239 0.435 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 215.41998 48.70409] CT
+0.184 0.769 0.635 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.27502 177.48557] CT
+0.996 0.749 0.227 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.67575 171.77794] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 446.12189 272.88043] CT
+0.957 0.894 0.149 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.60318 189.0797] CT
+0.996 0.765 0.216 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 125.4026 155.84564] CT
+0.094 0.678 0.859 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 455.95541 244.59642] CT
+0.973 0.843 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 236.19801 365.2236] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.79077 224.27702] CT
+0.984 0.82 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 235.8699 365.11456] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.96515 210.70255] CT
+0.992 0.796 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 328.09454 35.89338] CT
+0.459 0.8 0.376 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 259.14377 34.40447] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 314.71741 372.10574] CT
+0.275 0.251 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 201.6553 56.16372] CT
+0.161 0.761 0.667 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 151.19351 102.62467] CT
+0 0.725 0.773 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 254.81213 370.24368] CT
+0.278 0.329 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 279.25061 31.9379] CT
+0.302 0.796 0.506 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 386.0744 61.10949] CT
+0.667 0.776 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 457.53857 237.72354] CT
+0.976 0.839 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.02554 222.33656] CT
+0.988 0.812 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 318.87823 371.44608] CT
+0.275 0.247 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 298.80881 373.67316] CT
+0.278 0.275 0.918 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 132.23593 269.10379] CT
+0.173 0.553 0.945 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 236.68929 40.11454] CT
+0.212 0.78 0.596 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 151.09106 102.76686] CT
+0 0.725 0.773 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.81143 213.50986] CT
+0.992 0.8 0.192 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 446.10638 272.91492] CT
+0.957 0.894 0.149 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 449.66312 141.10577] CT
+0.941 0.725 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 285.17899 31.66791] CT
+0.329 0.8 0.486 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 454.81802 248.87312] CT
+0.969 0.859 0.165 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.08096 182.25996] CT
+0.118 0.651 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 132.37541 136.06557] CT
+0.063 0.694 0.835 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 254.85951 370.25363] CT
+0.278 0.329 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 309.49631 32.71407] CT
+0.404 0.8 0.42 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 304.54947 373.28046] CT
+0.278 0.263 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 286.28531 31.64032] CT
+0.329 0.8 0.486 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 206.84674 53.1577] CT
+0.165 0.765 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.5285 226.25336] CT
+0.984 0.82 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 420.84692 92.42592] CT
+0.816 0.749 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 162.82668 88.21062] CT
+0.024 0.737 0.749 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 453.41431 253.62323] CT
+0.965 0.863 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 149.05103 299.83609] CT
+0.18 0.506 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 313.23242 372.31586] CT
+0.275 0.251 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 445.63382 273.95697] CT
+0.957 0.894 0.149 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 402.4281 331.79358] CT
+0.243 0.153 0.671 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.38855 186.62334] CT
+0.996 0.761 0.22 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 396.8266 336.46762] CT
+0.243 0.157 0.682 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 442.97101 279.51065] CT
+0.957 0.902 0.145 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 415.67001 318.9368] CT
+0.973 0.969 0.09 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 242.74315 367.24655] CT
+0.278 0.345 0.973 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 156.82784 95.2442] CT
+0.008 0.729 0.761 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 457.04156 240.02512] CT
+0.976 0.839 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 148.99744 105.74175] CT
+0 0.722 0.78 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 139.44301 284.14359] CT
+0.176 0.533 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 221.29115 45.99728] CT
+0.188 0.773 0.627 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14691 203.77798] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.14614 212.81393] CT
+0.137 0.62 0.898 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 254.0753 370.08719] CT
+0.278 0.329 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.54724 172.48466] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 373.35837 53.2719] CT
+0.627 0.784 0.251 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.98856 229.72137] CT
+0.149 0.596 0.914 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 396.77243 336.51086] CT
+0.243 0.157 0.682 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 451.39709 259.69995] CT
+0.965 0.871 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 416.65204 317.86551] CT
+0.969 0.965 0.098 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 233.73575 41.11258] CT
+0.204 0.78 0.604 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 350.59372 362.81476] CT
+0.267 0.208 0.824 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 427.39148 304.80835] CT
+0.961 0.941 0.122 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 443.62198 127.30058] CT
+0.918 0.729 0.188 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 194.07803 344.49377] CT
+0.255 0.42 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 306.10873 373.14023] CT
+0.278 0.263 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 345.59558 364.61862] CT
+0.267 0.212 0.831 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 329.50537 369.27823] CT
+0.275 0.231 0.867 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 400.57574 72.11569] CT
+0.733 0.765 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 187.85376 65.42386] CT
+0.122 0.753 0.694 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 139.17702 283.64963] CT
+0.176 0.533 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 212.14099 355.16489] CT
+0.267 0.388 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 318.1167 371.57468] CT
+0.275 0.247 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.15579 228.80066] CT
+0.98 0.827 0.18 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.1377 204.80084] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 123.89849 244.0127] CT
+0.157 0.584 0.922 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 220.76938 46.22702] CT
+0.188 0.773 0.627 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 446.21793 132.83372] CT
+0.925 0.729 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 412.7482 83.48055] CT
+0.78 0.757 0.161 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 323.89532 370.51004] CT
+0.275 0.243 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 358.79971 46.03713] CT
+0.573 0.792 0.29 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.13318 200.35051] CT
+0.992 0.784 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 352.49387 43.41751] CT
+0.545 0.792 0.314 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 219.19359 358.56647] CT
+0.271 0.38 0.984 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 180.08249 333.93866] CT
+0.235 0.443 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 454.35788 250.48688] CT
+0.969 0.859 0.165 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.08485 193.78725] CT
+0.125 0.639 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 132.53252 269.80457] CT
+0.173 0.553 0.945 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 360.78354 46.92313] CT
+0.573 0.792 0.29 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 397.64465 335.80994] CT
+0.243 0.157 0.682 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.33035 137.75903] CT
+0.933 0.725 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 241.90355 367.00302] CT
+0.278 0.345 0.973 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 219.77679 46.66981] CT
+0.188 0.773 0.627 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 151.46133 102.25443] CT
+0 0.725 0.773 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 262.22845 371.63181] CT
+0.278 0.318 0.953 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.55669 187.21286] CT
+0.122 0.647 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 370.70856 353.67532] CT
+0.259 0.188 0.769 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 338.76929 366.8045] CT
+0.271 0.22 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.80808 176.93489] CT
+0.114 0.655 0.878 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 285.61401 373.84378] CT
+0.278 0.29 0.933 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 226.821 361.81204] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 347.46323 363.96509] CT
+0.267 0.212 0.831 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 377.51721 349.83182] CT
+0.255 0.18 0.749 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.32825 137.75397] CT
+0.933 0.725 0.204 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 308.11566 372.93857] CT
+0.278 0.259 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.3269 173.73782] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 153.68901 306.24704] CT
+0.184 0.494 0.984 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 348.63739 41.95828] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 206.51521 352.15756] CT
+0.267 0.396 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.8671 223.66621] CT
+0.988 0.812 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 203.63022 350.50854] CT
+0.263 0.4 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 228.91791 42.87098] CT
+0.2 0.776 0.612 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 202.47826 349.8291] CT
+0.259 0.408 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 146.13734 110.03615] CT
+0.004 0.718 0.792 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 182.18053 335.66833] CT
+0.235 0.443 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 130.65176 140.29633] CT
+0.071 0.69 0.839 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 441.96909 281.47559] CT
+0.957 0.906 0.141 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 234.05505 364.49823] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 272.15302 32.53305] CT
+0.29 0.796 0.514 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 450.20517 262.97144] CT
+0.961 0.875 0.157 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 138.15463 281.71396] CT
+0.176 0.533 0.961 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 430.67413 300.23392] CT
+0.961 0.937 0.125 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 381.02942 57.81564] CT
+0.655 0.78 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 228.31235 362.39633] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 124.83566 247.61714] CT
+0.161 0.58 0.925 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 396.02216 68.39366] CT
+0.706 0.773 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 357.99805 359.81238] CT
+0.263 0.2 0.804 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.77698 174.34824] CT
+0.996 0.745 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.01264 229.87184] CT
+0.145 0.604 0.91 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 147.56987 107.85017] CT
+0 0.722 0.784 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 306.23724 32.37197] CT
+0.388 0.8 0.431 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 392.36679 339.9118] CT
+0.247 0.165 0.706 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.87242 199.97952] CT
+0.129 0.635 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.22403 214.05887] CT
+0.141 0.616 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 350.79565 42.76184] CT
+0.545 0.792 0.314 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.26825 220.10066] CT
+0.988 0.812 0.184 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 135.49539 276.37503] CT
+0.176 0.545 0.953 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 245.19992 367.93256] CT
+0.278 0.341 0.969 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 418.66638 89.8904] CT
+0.804 0.749 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 339.21786 366.6705] CT
+0.271 0.22 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 229.36702 362.79987] CT
+0.275 0.361 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 184.63602 337.62311] CT
+0.239 0.435 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 384.96762 60.36505] CT
+0.667 0.776 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 449.87863 263.8331] CT
+0.961 0.875 0.157 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 299.42657 31.8598] CT
+0.365 0.8 0.455 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 123.19882 241.08653] CT
+0.153 0.588 0.922 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 171.09564 79.6481] CT
+0.063 0.741 0.725 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.7782 214.02499] CT
+0.992 0.8 0.192 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 339.41965 366.60977] CT
+0.271 0.22 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.01358 183.05984] CT
+0.996 0.761 0.22 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 136.55363 126.94408] CT
+0.031 0.706 0.816 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 313.01251 372.34583] CT
+0.275 0.251 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 391.79639 340.33566] CT
+0.247 0.165 0.706 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 168.32297 82.38795] CT
+0.047 0.741 0.733 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 419.20685 314.99045] CT
+0.969 0.965 0.098 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.82916 213.22456] CT
+0.992 0.8 0.192 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 387.82111 343.18985] CT
+0.251 0.169 0.718 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 297.32755 373.74307] CT
+0.278 0.275 0.918 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 203.25574 350.289] CT
+0.263 0.4 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 405.8544 328.72653] CT
+0.239 0.149 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 170.33853 325.11606] CT
+0.216 0.459 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.90409 198.44757] CT
+0.129 0.635 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 250.4305 369.263] CT
+0.278 0.333 0.965 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 196.55261 59.36273] CT
+0.153 0.761 0.671 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 327.70306 369.6955] CT
+0.275 0.235 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 302.65466 373.43152] CT
+0.278 0.271 0.914 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 354.94925 44.40254] CT
+0.561 0.792 0.302 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 152.20833 304.2674] CT
+0.184 0.502 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 296.28363 31.71539] CT
+0.353 0.8 0.467 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 438.56192 287.73047] CT
+0.957 0.918 0.137 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 207.52469 52.78285] CT
+0.173 0.765 0.651 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.8788 205.88965] CT
+0.137 0.624 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 298.94965 373.66586] CT
+0.278 0.275 0.918 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 154.89314 97.68593] CT
+0.004 0.729 0.769 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 296.24738 373.78595] CT
+0.278 0.275 0.918 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 121.60781 172.14948] CT
+0.11 0.659 0.875 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 196.02705 59.70663] CT
+0.141 0.757 0.678 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 240.17976 39.0116] CT
+0.216 0.784 0.588 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 446.09048 272.95035] CT
+0.957 0.894 0.149 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 137.88043 124.31557] CT
+0.031 0.706 0.816 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 259.5936 34.32264] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.05392 208.48418] CT
+0.992 0.796 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 442.06152 281.29691] CT
+0.957 0.906 0.141 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.85944 230.65733] CT
+0.98 0.827 0.18 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 149.01598 299.78519] CT
+0.18 0.506 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 131.1143 139.12877] CT
+0.063 0.694 0.835 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 262.13742 33.88319] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 351.92062 43.19388] CT
+0.545 0.792 0.314 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 259.98318 34.25278] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 142.21332 116.4284] CT
+0.008 0.714 0.8 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 235.70927 365.06094] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 306.81705 32.42822] CT
+0.388 0.8 0.431 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 247.27757 37.01794] CT
+0.231 0.788 0.569 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 161.76253 89.40331] CT
+0.024 0.737 0.749 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 303.16132 32.1068] CT
+0.376 0.8 0.443 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 345.96234 41.0078] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 145.77478 294.89883] CT
+0.18 0.518 0.973 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 129.01205 144.6535] CT
+0.078 0.69 0.843 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 175.15076 329.64352] CT
+0.224 0.455 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 334.71091 37.54329] CT
+0.486 0.8 0.357 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 276.44046 373.36203] CT
+0.278 0.302 0.941 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 389.43771 63.4501] CT
+0.682 0.776 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 439.0459 118.62128] CT
+0.89 0.733 0.169 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 402.6326 331.61514] CT
+0.243 0.153 0.671 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 406.5856 77.44989] CT
+0.757 0.761 0.169 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 124.11666 244.88123] CT
+0.157 0.584 0.922 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 288.97824 373.89694] CT
+0.278 0.286 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 145.2524 111.4239] CT
+0.004 0.718 0.792 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 248.24945 368.72955] CT
+0.278 0.341 0.969 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.08829 207.34532] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 307.57303 372.99542] CT
+0.278 0.259 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 126.24012 252.49962] CT
+0.165 0.573 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.54996 267.2034] CT
+0.961 0.882 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 206.59741 53.29655] CT
+0.165 0.765 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.97159 210.56252] CT
+0.992 0.796 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 323.2749 34.8658] CT
+0.443 0.8 0.388 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.96613 182.65422] CT
+0.996 0.761 0.22 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 407.68015 327.02271] CT
+0.976 0.98 0.078 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 333.31329 368.32864] CT
+0.271 0.227 0.859 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 278.61374 373.52081] CT
+0.278 0.298 0.937 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 346.94733 364.14804] CT
+0.267 0.212 0.831 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 177.16953 74.05809] CT
+0.086 0.745 0.714 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 336.57965 367.43958] CT
+0.271 0.22 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 386.98099 343.7713] CT
+0.251 0.169 0.718 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 243.73035 367.52695] CT
+0.278 0.345 0.973 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 371.15982 52.06686] CT
+0.616 0.784 0.259 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 448.25073 267.93463] CT
+0.961 0.882 0.153 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 143.75275 291.65482] CT
+0.176 0.522 0.969 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 261.9292 33.91768] CT
+0.259 0.792 0.545 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 263.00214 371.7572] CT
+0.278 0.318 0.953 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 455.01349 157.33118] CT
+0.976 0.729 0.239 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 459.48862 178.96069] CT
+0.996 0.757 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 227.51883 362.08746] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 304.51132 373.28372] CT
+0.278 0.263 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 352.12598 362.22629] CT
+0.267 0.208 0.824 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 161.36171 315.6416] CT
+0.2 0.478 0.988 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 385.84525 60.95432] CT
+0.667 0.776 0.224 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 204.69818 351.12762] CT
+0.263 0.4 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 204.32065 350.90994] CT
+0.263 0.4 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 394.58148 67.26924] CT
+0.706 0.773 0.196 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 442.67783 280.09213] CT
+0.957 0.906 0.141 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 146.33472 295.76941] CT
+0.18 0.514 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.72795 185.43671] CT
+0.122 0.647 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 404.51495 329.94531] CT
+0.239 0.149 0.659 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 303.4693 373.36917] CT
+0.278 0.263 0.906 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.26346 171.4494] CT
+0.996 0.745 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 168.3541 323.14349] CT
+0.212 0.467 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 239.64244 39.17604] CT
+0.216 0.784 0.588 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 319.30042 371.37326] CT
+0.275 0.247 0.89 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 125.92557 154.04782] CT
+0.09 0.682 0.855 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 412.05481 82.77106] CT
+0.769 0.757 0.165 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.43655 216.90741] CT
+0.141 0.616 0.902 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 456.38693 242.8463] CT
+0.973 0.843 0.173 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 193.6748 344.22006] CT
+0.255 0.42 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 119.52498 187.56483] CT
+0.122 0.647 0.882 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 167.21825 83.51508] CT
+0.047 0.741 0.733 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 422.2807 311.3508] CT
+0.965 0.953 0.11 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.96469 194.78773] CT
+0.996 0.773 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 288.09616 373.8894] CT
+0.278 0.286 0.929 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 434.63309 294.25735] CT
+0.961 0.925 0.133 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 140.42082 285.92685] CT
+0.176 0.529 0.965 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 150.76683 103.21886] CT
+0 0.722 0.78 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 215.24361 48.7896] CT
+0.184 0.769 0.635 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14758 203.65852] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 118.85039 202.38452] CT
+0.133 0.631 0.894 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 252.98244 35.65117] CT
+0.239 0.788 0.561 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 348.37024 41.8611] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 122.18438 169.13097] CT
+0.106 0.667 0.871 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 438.47015 117.6093] CT
+0.89 0.733 0.169 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 120.43279 179.52754] CT
+0.114 0.655 0.878 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 233.65303 364.35861] CT
+0.275 0.357 0.976 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 460.80795 191.9351] CT
+0.996 0.773 0.212 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 165.38792 85.42928] CT
+0.035 0.737 0.741 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 313.66025 33.24331] CT
+0.416 0.8 0.412 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 204.34544 350.92429] CT
+0.263 0.4 0.992 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 434.58136 294.33902] CT
+0.961 0.925 0.133 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 166.52644 84.23164] CT
+0.035 0.737 0.741 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 337.18961 367.26584] CT
+0.271 0.22 0.851 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 345.96906 41.01013] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 382.8765 58.99229] CT
+0.655 0.78 0.231 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 225.50946 361.28482] CT
+0.275 0.369 0.98 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 376.93237 55.32177] CT
+0.643 0.78 0.239 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 458.43915 233.091] CT
+0.98 0.831 0.176 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 197.7892 58.56438] CT
+0.153 0.761 0.671 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 461.14557 203.97928] CT
+0.992 0.788 0.2 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 349.38104 42.23142] CT
+0.529 0.796 0.325 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 142.87256 115.30951] CT
+0.008 0.714 0.8 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 366.50458 49.65078] CT
+0.6 0.788 0.271 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 170.42126 325.19693] CT
+0.216 0.459 0.996 RC
+N
+f-1068963852
+f
+GR
+GS
+[1 0 0 1 407.11105 327.55841] CT
+0 0.502 0.8 RC
+N
+/f-1050180182{23.717 0 M
+23.717 -13.099 13.099 -23.717 0 -23.717 C
+-13.099 -23.717 -23.717 -13.099 -23.717 0 C
+-23.717 13.099 -13.099 23.717 0 23.717 C
+13.099 23.717 23.717 13.099 23.717 0 C
+cp}def
+f-1050180182
+f
+GR
+GS
+[1 0 0 1 383.15005 327.55841] CT
+/Helvetica 18.5 F
+GS
+[1 0 0 1 0 0] CT
+0 7 moveto 
+1 -1 scale
+(Smax) t 
+GR
+GR
+GS
+[1 0 0 1 290.05743 202.45462] CT
+0.8 0.502 0 RC
+N
+f-1050180182
+f
+GR
+GS
+[1 0 0 1 267.80792 202.45462] CT
+/Helvetica 18.5 F
+GS
+[1 0 0 1 0 0] CT
+0 7 moveto 
+1 -1 scale
+(Smin) t 
+GR
+GR
+%%Trailer
+%%Pages: 1
+%%EOF

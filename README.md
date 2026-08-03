@@ -1,0 +1,122 @@
+# 1D Swarmalator Model — attractive and repulsive interactions
+
+Code accompanying:
+
+> Baoli Hao, Ming Zhong and Kevin O'Keeffe,
+> **"Attractive and repulsive interactions in the one-dimensional swarmalator model"**,
+> *Physical Review E* **108**, 064214 (2023).
+> [doi:10.1103/PhysRevE.108.064214](https://doi.org/10.1103/PhysRevE.108.064214)
+
+## The model
+
+`N` swarmalators on a ring, with position `xᵢ ∈ S¹` and phase `θᵢ ∈ S¹`:
+
+```
+ẋᵢ = ν + (Jᵢ/N) Σⱼ sin(xⱼ − xᵢ) cos(θⱼ − θᵢ)        (1)
+θ̇ᵢ = ω + (Kᵢ/N) Σⱼ sin(θⱼ − θᵢ) cos(xⱼ − xᵢ)        (2)
+
+h(K) = p·δ(K − Kp) + q·δ(K − Kn),  q = 1 − p,  Kp > 0 > Kn      (3)
+```
+
+A fraction `p` of **conformists** (`Kp > 0`) coexists with `q` **contrarians**
+(`Kn < 0`). With `J = 1`, `ν = ω = 0`, three parameters remain: `(p, Kp, Kn)`.
+Diagnostics are the rainbow order parameters `W± = (1/N) Σⱼ exp(i(xⱼ ± θⱼ))`, with
+`Smax/Smin = max/min(|W₊|, |W₋|)`, and the mean speed `V = (1/N) Σⱼ ⟨|ẋⱼ|⟩ₜ`.
+
+| State | `Smax` | `Smin` | `V` | rotations |
+|---|---|---|---|---|
+| static sync | 1 | 1 | 0 | 0, 0 |
+| polarized | 1 | \|2p−1\| | 0 | 0, 0 |
+| static phase wave | 1 | 0 | 0 | 0, 0 |
+| static async | 0 | 0 | 0 | 0, 0 |
+| breathing polarized | ≈1 | oscillates | >0 | 0, 0 |
+| swirling | noisy | noisy | >0 | one = 1 |
+| active bands | noisy | noisy | >0 | 1, 1 |
+
+## Quick start
+
+Requires **MATLAB R2020b+**. No toolboxes needed. (The Parallel Computing Toolbox is
+used opportunistically by `fig04`; without it `parfor` becomes an ordinary loop.)
+
+```matlab
+>> startup_paths                       % run this first, once per session
+
+>> out = simulate('p', 0.8, 'Kp', 0.5, 'Kn', -0.5, 'T', 1000);
+>> [Smax, Smin] = order_parameters(out.x, out.theta);
+>> classify_state(out)
+ans =
+    'polarized'
+
+>> plot_ring(out.x, out.theta)                          % Fig. 1 style
+>> plot_x_theta(out.x, out.theta, out.isConformist)     % Fig. 2 style
+```
+
+```matlab
+>> addpath tests; run_all_tests   % correctness checks, ~1 min
+>> run_everything                 % tests + all 7 figures, coarse, ~10-20 min
+>> run_everything('full')         % paper resolution, hours
+```
+
+Every function has full help text (`help simulate`, `help classify_state`, …); the
+non-obvious design decisions are documented there rather than here.
+
+## Layout
+
+```
+startup_paths.m   adds src/, theory/, plotting/, figures/ to the path
+src/              model, integration, diagnostics
+theory/           linear stability, Sec. IV (Eqs. 27-31, 34-40, 41-42)
+figures/          one script per paper figure
+plotting/         plot_ring, plot_x_theta, animate_x_theta
+tests/            run_all_tests
+results/          published .eps figures + supplementary movie
+```
+
+| Paper figure | Script |
+|---|---|
+| Fig. 1 four static states on the ring | `fig01_stationary_states` |
+| Fig. 2 the same four in `(x, θ)` | `fig02_x_theta_plane` |
+| Fig. 3 `Smax, Smin, V` vs `p` | `fig03_order_parameters_vs_p` |
+| Fig. 4 `(p, Kn)` phase diagram | `fig04_phase_diagram` |
+| Fig. 5 the three unsteady states | `fig05_unsteady_states` |
+| Fig. 6 rotation fractions vs `p` | `fig06_rotation_fractions` |
+| Fig. 7 Gaussian / mixed-Gaussian `h(K)` | `fig07_gaussian_couplings` |
+
+`results/` holds the published `.eps` figures under the same numbering, so
+`results/fig05c_active_bands.eps` is the panel that `figures/fig05_unsteady_states.m`
+regenerates.
+
+## Notes
+
+Three places where output can legitimately differ from the published figures:
+
+- **Fig. 4** needs `N = 5000` and `T ≥ 800`. Eq. (42) is a continuum result, so at small
+  `N` the static async region comes out too small; short runs leave transients that make
+  the diagram speckled.
+- **Fig. 5(a)** the breathing amplitude is set by the initial condition, not by the
+  parameters — from random data it depends on the seed. `polarized_ic` makes it
+  deterministic.
+- **Fig. 6** which of `δx`, `δθ` saturates first is a convention; ours is the mirror of
+  the published panel. The region structure is the same.
+
+## Citing
+
+```bibtex
+@article{Hao2023Swarmalator1D,
+  title   = {Attractive and repulsive interactions in the one-dimensional swarmalator model},
+  author  = {Hao, Baoli and Zhong, Ming and O'Keeffe, Kevin},
+  journal = {Physical Review E},
+  volume  = {108},
+  number  = {6},
+  pages   = {064214},
+  year    = {2023},
+  doi     = {10.1103/PhysRevE.108.064214}
+}
+```
+
+Part of a series: uniform `(J, K)` [PRE **105**, 014211 (2022)], distributed natural
+frequencies [PRL **129**, 208002 (2022)], random `Kⱼ` [PRE **105**, 064208 (2022)], and
+`Kᵢ` of mixed sign (this work). More swarmalator code at
+[github.com/Khev/swarmalators](https://github.com/Khev/swarmalators).
+
+Supported by NSF-2225507 (M.Z.). MIT licensed — see [LICENSE](LICENSE).
