@@ -1,10 +1,10 @@
-# 1D Swarmalator Model — attractive and repulsive interactions
+# Attractive and repulsive interactions in the one-dimensional swarmalator model
 
-Code accompanying:
+MATLAB code accompanying:
 
-> Baoli Hao, Ming Zhong and Kevin O'Keeffe,
-> **"Attractive and repulsive interactions in the one-dimensional swarmalator model"**,
-> *Physical Review E* **108**, 064214 (2023).
+> B. Hao, M. Zhong and K. P. O'Keeffe,
+> "Attractive and repulsive interactions in the one-dimensional swarmalator model",
+> *Phys. Rev. E* **108**, 064214 (2023).
 > [doi:10.1103/PhysRevE.108.064214](https://doi.org/10.1103/PhysRevE.108.064214)
 
 ## The model
@@ -114,9 +114,26 @@ Three places where output can legitimately differ from the published figures:
 }
 ```
 
-Part of a series: uniform `(J, K)` [PRE **105**, 014211 (2022)], distributed natural
-frequencies [PRL **129**, 208002 (2022)], random `Kⱼ` [PRE **105**, 064208 (2022)], and
-`Kᵢ` of mixed sign (this work). More swarmalator code at
-[github.com/Khev/swarmalators](https://github.com/Khev/swarmalators).
+## Related work
+
+This paper is the mixed-sign `Kᵢ` entry in a series on the 1D swarmalator model:
+
+1. K. P. O'Keeffe, S. Ceron and K. Petersen,
+   "Collective behavior of swarmalators on a ring",
+   *Phys. Rev. E* **105**, 014211 (2022).
+   [doi:10.1103/PhysRevE.105.014211](https://doi.org/10.1103/PhysRevE.105.014211)
+   — uniform `(J, K)`.
+2. S. Yoon, K. P. O'Keeffe, J. F. F. Mendes and A. V. Goltsev,
+   "Sync and swarm: solvable model of nonidentical swarmalators",
+   *Phys. Rev. Lett.* **129**, 208002 (2022).
+   [doi:10.1103/PhysRevLett.129.208002](https://doi.org/10.1103/PhysRevLett.129.208002)
+   — distributed natural frequencies.
+3. K. P. O'Keeffe and H. Hong,
+   "Swarmalators on a ring with distributed couplings",
+   *Phys. Rev. E* **105**, 064208 (2022).
+   [doi:10.1103/PhysRevE.105.064208](https://doi.org/10.1103/PhysRevE.105.064208)
+   — random `Kⱼ` of a single sign.
+
+More swarmalator code: [github.com/Khev/swarmalators](https://github.com/Khev/swarmalators).
 
 Supported by NSF-2225507 (M.Z.). MIT licensed — see [LICENSE](LICENSE).
