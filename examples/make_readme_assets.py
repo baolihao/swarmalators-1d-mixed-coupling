@@ -126,9 +126,9 @@ def _torus_axes(ax, labels=True):
     ax.set_xlim(-0.15, TWO_PI + 0.15); ax.set_ylim(-0.15, TWO_PI + 0.15)
     ax.set_xticks([0, np.pi, TWO_PI]); ax.set_yticks([0, np.pi, TWO_PI])
     ax.set_xticklabels(["0", "π", "2π"]); ax.set_yticklabels(["0", "π", "2π"] if labels else [])
-    ax.set_xlabel("position x")
+    ax.set_xlabel("x")
     if labels:
-        ax.set_ylabel("phase θ")
+        ax.set_ylabel("θ")
     ax.set_aspect("equal")
 
 
@@ -139,8 +139,8 @@ def _scatter_groups(ax, x, th, conf, s=7):
 
 
 def _group_legend(fig, y=0.0, note=None):
-    h = [Line2D([], [], ls="", marker=CONF_MARKER, color=CONF_COLOR, ms=6, label="conformists (K = Kp > 0)"),
-         Line2D([], [], ls="", marker=CONTR_MARKER, color=CONTR_COLOR, ms=6, label="contrarians (K = Kn < 0)")]
+    h = [Line2D([], [], ls="", marker=CONF_MARKER, color=CONF_COLOR, ms=6, label="conformists"),
+         Line2D([], [], ls="", marker=CONTR_MARKER, color=CONTR_COLOR, ms=6, label="contrarians")]
     if note:
         h.append(Line2D([], [], ls="", label=note))
     fig.legend(handles=h, loc="upper center", ncol=len(h), bbox_to_anchor=(0.5, y), handletextpad=0.3,
@@ -161,13 +161,13 @@ def gallery(path, runs=None):
         ax.plot(np.cos(s), np.sin(s), color="0.75", lw=0.8, zorder=0)
         sc = ax.scatter(np.cos(x), np.sin(x), c=th, cmap=cmap, vmin=0, vmax=TWO_PI, s=22, lw=0)
         ax.set_aspect("equal"); ax.set_xlim(-1.2, 1.2); ax.set_ylim(-1.2, 1.2); ax.axis("off")
-        ax.set_title(f"{name}\n{_params(p, Kp, Kn, show_kp=False)}", fontsize=10)
+        ax.set_title(name)
         _scatter_groups(axs[1, j], x, th, conf)
         _torus_axes(axs[1, j], labels=(j == 0))
     cax = fig.add_axes([0.915, 0.58, 0.012, 0.25])
     cb = fig.colorbar(sc, cax=cax, ticks=[0, np.pi, TWO_PI])
-    cb.ax.set_yticklabels(["0", "π", "2π"]); cb.set_label("phase θ", fontsize=10); cb.outline.set_visible(False)
-    _group_legend(fig, y=0.0, note=f"Kp = {_fmt(STATIC[0][2])}, N = {N_DEFAULT}")
+    cb.ax.set_yticklabels(["0", "π", "2π"]); cb.set_label("θ"); cb.outline.set_visible(False)
+    _group_legend(fig, y=0.0)
     fig.savefig(path, dpi=200, bbox_inches="tight")
     return fig
 
@@ -212,19 +212,19 @@ def banner(path, runs=None, n_frames=200, fps=20):
                 ax.plot(xs, ys, color="0.7", lw=0.8, zorder=1)
         a, b = _scatter_groups(ax, r["x"][:, frames[0]], r["th"][:, frames[0]], r["conf"], s=9)
         _torus_axes(ax, labels=(j == 0))
-        ax.set_title(f"{name}\n{_params(p, Kp, Kn)}", fontsize=10)
+        ax.set_title(name)
         bx = axs[1, j]
         bx.plot(t[k], Smax, color="black", lw=1.1, label="S_max")
         bx.plot(t[k], Smin, color="0.45", lw=1.1, ls=(0, (3, 1.5)), label="S_min")
         bx.set_ylim(0, 1.05); bx.set_xlim(t[0], t[-1]); bx.set_yticks([0, 0.5, 1])
         if j > 0:
             bx.set_yticklabels([])
-        bx.set_xlabel("time t")
+        bx.set_xlabel("t")
         cur = bx.axvline(t[frames[0]], color="#6B6B6B", lw=0.8)
         artists.append((a, b, cur, frames, r))
-    axs[1, 0].set_ylabel("order\nparameter")
+    axs[1, 0].set_ylabel("S")
     axs[1, 2].legend(loc="lower right", ncol=2, fontsize=9, borderaxespad=0.1, handlelength=1.8)
-    _group_legend(fig, y=0.065, note=f"N = {N_DEFAULT}")
+    _group_legend(fig, y=0.065)
     images = []
     for f in range(n_frames):
         for a, b, cur, frames, r in artists:

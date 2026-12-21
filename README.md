@@ -11,10 +11,6 @@
   <a href="#citing">Citation</a>
 </p>
 
-The three unsteady states of Fig. 5: conformists (`K = Kp > 0`) in blue, contrarians
-(`K = Kn < 0`) in red. The breathing panel spans six breathing periods, the other two
-300 time units. Regenerate with `python examples/make_readme_assets.py`.
-
 MATLAB code accompanying:
 
 > B. Hao, M. Zhong and K. P. O'Keeffe,
@@ -48,9 +44,6 @@ Diagnostics are the rainbow order parameters `W± = (1/N) Σⱼ exp(i(xⱼ ± θ
 | swirling | noisy | noisy | >0 | one = 1 |
 | active bands | noisy | noisy | >0 | 1, 1 |
 
-The four static states (Fig. 1 parameters): on top the swarmalators on the ring,
-coloured by phase on a cyclic colour map; below the same snapshot in the `(x, θ)` plane.
-
 <p align="center">
   <img src="assets/stationary_states.png" width="900"
        alt="Static sync, polarized, static phase wave and static async states on the ring and in the (x, theta) plane">
@@ -58,11 +51,10 @@ coloured by phase on a cyclic colour map; below the same snapshot in the `(x, θ
 
 ## Quick start
 
-Requires **MATLAB R2020b+**. No toolboxes needed. (The Parallel Computing Toolbox is
-used opportunistically by `fig04`; without it `parfor` becomes an ordinary loop.)
+Requires **MATLAB R2020b+**, no toolboxes.
 
 ```matlab
->> startup_paths                       % run this first, once per session
+>> startup_paths
 
 >> out = simulate('p', 0.8, 'Kp', 0.5, 'Kn', -0.5, 'T', 1000);
 >> [Smax, Smin] = order_parameters(out.x, out.theta);
@@ -75,26 +67,23 @@ ans =
 ```
 
 ```matlab
->> addpath tests; run_all_tests   % correctness checks, ~1 min
->> run_everything                 % tests + all 7 figures, coarse, ~10-20 min
->> run_everything('full')         % paper resolution, hours
+>> addpath tests; run_all_tests   % tests
+>> run_everything                 % tests + all figures, coarse
+>> run_everything('full')         % paper resolution
 ```
-
-Every function has full help text (`help simulate`, `help classify_state`, …); the
-non-obvious design decisions are documented there rather than here.
 
 ## Layout
 
 ```
 startup_paths.m   adds src/, theory/, plotting/, figures/ to the path
 src/              model, integration, diagnostics
-theory/           linear stability, Sec. IV (Eqs. 27-31, 34-40, 41-42)
+theory/           linear stability (Sec. IV)
 figures/          one script per paper figure
 plotting/         plot_ring, plot_x_theta, animate_x_theta
 tests/            run_all_tests
-examples/         make_readme_assets.py (Python port; regenerates assets/)
-assets/           README banner and static-state gallery
-results/          published .eps figures + supplementary movie
+examples/         script for the README figures
+assets/           README figures
+results/          published figures + supplementary movie
 ```
 
 | Paper figure | Script |
@@ -106,29 +95,6 @@ results/          published .eps figures + supplementary movie
 | Fig. 5 the three unsteady states | `fig05_unsteady_states` |
 | Fig. 6 rotation fractions vs `p` | `fig06_rotation_fractions` |
 | Fig. 7 Gaussian / mixed-Gaussian `h(K)` | `fig07_gaussian_couplings` |
-
-`results/` holds the published `.eps` figures under the same numbering, so
-`results/fig05c_active_bands.eps` is the panel that `figures/fig05_unsteady_states.m`
-regenerates.
-
-## Notes
-
-Three places where output can legitimately differ from the published figures:
-
-- **Fig. 4** needs `N = 5000` and `T ≥ 800`. Eq. (42) is a continuum result, so at small
-  `N` the static async region comes out too small; short runs leave transients that make
-  the diagram speckled.
-- **Fig. 5(a)** the breathing amplitude is set by the initial condition, not by the
-  parameters — from random data it depends on the seed. `polarized_ic` makes it
-  deterministic.
-- **Fig. 6** which of `δx`, `δθ` saturates first is a convention; ours is the mirror of
-  the published panel. The region structure is the same.
-- **Unsteady labels.** `classify_state` separates swirling from active bands by asking,
-  for conformists and contrarians separately, whether the group is locked in `x` or `θ`
-  (no member completes a rotation). The pooled fractions in the table above are window
-  dependent: at the Fig. 5(c) parameters the contrarians drift slowly in `θ`, so with
-  `T = 1000` only about half of them complete a rotation even though the state is
-  active bands.
 
 ## Citing
 
@@ -147,24 +113,21 @@ Three places where output can legitimately differ from the published figures:
 
 ## Related work
 
-This paper is the mixed-sign `Kᵢ` entry in a series on the 1D swarmalator model:
+Other work on the 1D swarmalator model:
 
 1. K. P. O'Keeffe, S. Ceron and K. Petersen,
    "Collective behavior of swarmalators on a ring",
    *Phys. Rev. E* **105**, 014211 (2022).
    [doi:10.1103/PhysRevE.105.014211](https://doi.org/10.1103/PhysRevE.105.014211)
-   — uniform `(J, K)`.
 2. S. Yoon, K. P. O'Keeffe, J. F. F. Mendes and A. V. Goltsev,
    "Sync and swarm: solvable model of nonidentical swarmalators",
    *Phys. Rev. Lett.* **129**, 208002 (2022).
    [doi:10.1103/PhysRevLett.129.208002](https://doi.org/10.1103/PhysRevLett.129.208002)
-   — distributed natural frequencies.
 3. K. P. O'Keeffe and H. Hong,
    "Swarmalators on a ring with distributed couplings",
    *Phys. Rev. E* **105**, 064208 (2022).
    [doi:10.1103/PhysRevE.105.064208](https://doi.org/10.1103/PhysRevE.105.064208)
-   — random `Kⱼ` of a single sign.
 
 More swarmalator code: [github.com/Khev/swarmalators](https://github.com/Khev/swarmalators).
 
-Supported by NSF-2225507 (M.Z.). MIT licensed — see [LICENSE](LICENSE).
+Supported by NSF-2225507 (M.Z.). [MIT License](LICENSE).
