@@ -98,6 +98,12 @@ Three places where output can legitimately differ from the published figures:
   deterministic.
 - **Fig. 6** which of `δx`, `δθ` saturates first is a convention; ours is the mirror of
   the published panel. The region structure is the same.
+- **Unsteady labels.** `classify_state` separates swirling from active bands by asking,
+  for conformists and contrarians separately, whether the group is locked in `x` or `θ`
+  (no member completes a rotation). The pooled fractions in the table above are window
+  dependent: at the Fig. 5(c) parameters the contrarians drift slowly in `θ`, so with
+  `T = 1000` only about half of them complete a rotation even though the state is
+  active bands.
 
 ## Citing
 

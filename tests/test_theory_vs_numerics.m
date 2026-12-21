@@ -49,8 +49,8 @@ end
 assert( polarized_stability(1, 0.5, -0.5,  0.8), 'polarized_stability false negative');
 assert(~polarized_stability(1, 0.5, -0.5,  0.3), 'polarized_stability false positive (p<1/2)');
 assert(~polarized_stability(1, 0.5, -2.0,  0.8), 'polarized_stability false positive (Hopf)');
-assert( sync_stability(1, 0.5, 0.5, 1.0, 100),   'sync_stability false negative');
-assert(~sync_stability(1, 0.5, -0.5, 1.0, 100),  'sync_stability false positive');
+assert( sync_stability(1, 0.5, -0.5, 1.0, 100),  'sync_stability false negative (p = 1, Kn irrelevant)');
+assert(~sync_stability(1, 0.5, -0.5, 0.8, 100),  'sync_stability false positive (contrarians present)');
 % p_s = -(J + Kn)/(Kp - Kn) = -(1 - 3)/(0.5 + 3) = 2/3.5 = 4/7
 assert(abs(async_critical_p(1, 0.5, -3) - 4/7) < 1e-12, 'async_critical_p wrong');
 fprintf('theory helper assertions ... PASS\n');

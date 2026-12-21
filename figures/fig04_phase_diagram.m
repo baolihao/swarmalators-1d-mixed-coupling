@@ -12,14 +12,18 @@ function D = fig04_phase_diagram(opts)
 %     p  = -(J+Kn)/(Kp-Kn)  async boundary,         Eq. (42)   ASYNC_CRITICAL_P
 %     p  = 1/2              polarized existence,    Eq. (29)
 %
-%   The default axes match the published figure: p in [0, 1], Kn in [-5, -0.5].
+%   The default grid covers the published figure, p in [0, 1] and
+%   Kn in [-5, 0], with pvals and Knvals at cell centres so that the image
+%   tiles exactly that rectangle.  The band -0.5 < Kn < 0 matters: for
+%   Kp = 0.5 the whole saddle-node boundary Kn = -(q/p) Kp of the polarized
+%   state (from (p, Kn) = (1/2, -1/2) to (1, 0)) lies inside it.
 %   A scan of the paper's own figure gives, for the async boundary,
 %   p_s = 0 at Kn = -1 and p_s ~ 0.75 at Kn = -5; ASYNC_CRITICAL_P returns
 %   0 and 0.727, so the overlaid curves line up with the published ones.
 %
 %   OPTIONS (struct, all optional)
 %     .pvals  [0.025:0.05:0.975] conformist fractions
-%     .Knvals [-5:0.2:-0.5]      contrarian couplings
+%     .Knvals [-4.9:0.2:-0.1]    contrarian couplings (cell centres)
 %     .N      [500]          system size.  The paper uses N = 5000; the O(N)
 %                            right-hand side makes that feasible but it is
 %                            still ~10x slower, so the default is reduced.
@@ -42,7 +46,7 @@ function D = fig04_phase_diagram(opts)
 %     D - struct with .pvals .Knvals .label (cell array) .code (numeric grid)
 %         .Smax .Smin .V, saved to results/fig04_data.mat
 %
-%   RUNTIME: numel(pvals) * numel(Knvals) integrations (625 with the
+%   RUNTIME: numel(pvals) * numel(Knvals) integrations (500 with the
 %   defaults).  Uses PARFOR over Kn if the Parallel Computing Toolbox is
 %   available, and falls back to a plain loop otherwise.
 %
@@ -52,7 +56,7 @@ function D = fig04_phase_diagram(opts)
 
 if nargin < 1, opts = struct(); end
 pvals  = getdef(opts, 'pvals',  0.025:0.05:0.975);
-Knvals = getdef(opts, 'Knvals', -5:0.2:-0.5);
+Knvals = getdef(opts, 'Knvals', -4.9:0.2:-0.1);
 N      = getdef(opts, 'N',      500);
 T      = getdef(opts, 'T',      1000);
 dt     = getdef(opts, 'dt',     1.0);
@@ -135,15 +139,16 @@ cb.FontSize = 9;
 hold(ax, 'on');
 
 % analytical boundaries (Sec. IV)
-pp = linspace(max(pvals(1), 1e-3), 1, 400);
+pp = linspace(0.5, 1, 400);                    % the boundary only exists for p >= 1/2
 plot(ax, pp, polarized_critical_kn(J, Kp, pp), 'k-',  'LineWidth', 2);   % Eq. (30)
 yline(ax, -J,  'k-',  'LineWidth', 2);                                   % Eq. (31)
 xline(ax, 0.5, 'k--', 'LineWidth', 1.5);                                 % Eq. (29)
-kk = linspace(Knvals(1), Knvals(end), 400);
+[pLim, kLim] = cell_limits(pvals, Knvals);
+kk = linspace(kLim(1), min(kLim(2), -J), 400); % p_s < 0 above Kn = -J
 plot(ax, async_critical_p(J, Kp, kk), kk, 'k-.', 'LineWidth', 2);        % Eq. (42)
 
-xlim(ax, [min(pvals) max(pvals)]);
-ylim(ax, [min(Knvals) max(Knvals)]);
+xlim(ax, pLim);
+ylim(ax, kLim);
 xlabel(ax, 'p',   'FontSize', 14);
 ylabel(ax, 'K_n', 'FontSize', 14);
 title(ax, sprintf('Phase diagram, K_p = %.2f, N = %d, T = %d', Kp, N, T));
@@ -155,6 +160,17 @@ if doSave
     save(fullfile(outdir, 'fig04_data.mat'), 'D');
     exportgraphics(fig, fullfile(outdir, 'fig04_phase_diagram.png'), 'Resolution', 200);
 end
+end
+
+% -------------------------------------------------------------------------
+function [pLim, kLim] = cell_limits(pvals, Knvals)
+% Axis limits at the outer cell edges, so the image is not cropped by half a
+% cell on each side (imagesc places values at cell centres).
+dp = 0; dk = 0;
+if numel(pvals)  > 1, dp = (pvals(end)  - pvals(1))  / (numel(pvals)  - 1) / 2; end
+if numel(Knvals) > 1, dk = (Knvals(end) - Knvals(1)) / (numel(Knvals) - 1) / 2; end
+pLim = [min(pvals) - dp, max(pvals) + dp];
+kLim = [min(Knvals) - dk, max(Knvals) + dk];
 end
 
 % -------------------------------------------------------------------------

@@ -6,7 +6,8 @@ function run_all_tests()
 %   Total runtime is roughly one minute, dominated by
 %   TEST_THEORY_VS_NUMERICS.
 
-tests = {@test_rhs_equivalence, @test_polarized_fixed_point, @test_theory_vs_numerics};
+tests = {@test_rhs_equivalence, @test_polarized_fixed_point, @test_sync_spectrum, ...
+         @test_theory_vs_numerics, @test_unsteady_states};
 
 nFail = 0;
 for i = 1:numel(tests)
