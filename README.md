@@ -1,5 +1,20 @@
 # Attractive and repulsive interactions in the one-dimensional swarmalator model
 
+<p align="center">
+  <img src="assets/banner.gif" width="900"
+       alt="Breathing polarized, swirling and active-band states of the 1D swarmalator model, animated in the (x, theta) plane with S_max and S_min below">
+</p>
+
+<p align="center">
+  <a href="https://doi.org/10.1103/PhysRevE.108.064214">Paper</a> ·
+  <a href="results/supplementary_movie.mov">Supplementary movie</a> ·
+  <a href="#citing">Citation</a>
+</p>
+
+The three unsteady states of Fig. 5: conformists (`K = Kp > 0`) in blue, contrarians
+(`K = Kn < 0`) in red. The breathing panel spans six breathing periods, the other two
+300 time units. Regenerate with `python examples/make_readme_assets.py`.
+
 MATLAB code accompanying:
 
 > B. Hao, M. Zhong and K. P. O'Keeffe,
@@ -32,6 +47,14 @@ Diagnostics are the rainbow order parameters `W± = (1/N) Σⱼ exp(i(xⱼ ± θ
 | breathing polarized | ≈1 | oscillates | >0 | 0, 0 |
 | swirling | noisy | noisy | >0 | one = 1 |
 | active bands | noisy | noisy | >0 | 1, 1 |
+
+The four static states (Fig. 1 parameters): on top the swarmalators on the ring,
+coloured by phase on a cyclic colour map; below the same snapshot in the `(x, θ)` plane.
+
+<p align="center">
+  <img src="assets/stationary_states.png" width="900"
+       alt="Static sync, polarized, static phase wave and static async states on the ring and in the (x, theta) plane">
+</p>
 
 ## Quick start
 
@@ -69,6 +92,8 @@ theory/           linear stability, Sec. IV (Eqs. 27-31, 34-40, 41-42)
 figures/          one script per paper figure
 plotting/         plot_ring, plot_x_theta, animate_x_theta
 tests/            run_all_tests
+examples/         make_readme_assets.py (Python port; regenerates assets/)
+assets/           README banner and static-state gallery
 results/          published .eps figures + supplementary movie
 ```
 
